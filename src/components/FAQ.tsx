@@ -15,42 +15,42 @@ const FAQ = () => {
     {
       question: "What do you do and what are you currently working on?",
       answer:
-        "I am an AI/ML engineer building deployable systems that close the gap between research and production. Currently, I am working on practical machine learning products in health AI, accessibility, computer vision, and intelligent automation — while pursuing my B.Tech in Data Science & AI at Thapar Institute of Engineering & Technology (TIET).",
+        "I am a full-stack developer and AI/ML engineer building deployable products that blend MERN development with GenAI and machine learning. I am currently finishing my B.Tech in CSE (AI/ML) at SRM University AP while building end-to-end projects with real-world impact.",
     },
     {
       question: "What kind of projects excite you the most?",
       answer:
-        "Projects where AI directly solves tangible user problems. My strongest areas are healthcare prediction systems, assistive AI for accessibility, deepfake detection, retinal image enhancement (RetiNex AI), and workflow automation. I enjoy the entire lifecycle — from research to deployment to performance monitoring.",
+        "Projects where AI directly solves meaningful problems for users. I enjoy building interview platforms, learning management systems, job portals, and machine learning systems that combine strong backend architecture with polished user experiences.",
     },
     {
       question: "What tools and technologies do you feel most comfortable with?",
       answer:
-        "My core stack includes Python, PyTorch, TensorFlow, scikit-learn, OpenCV, and MediaPipe for AI/ML. On the web side: Flask, FastAPI, React, and Next.js. For data persistence: PostgreSQL, MongoDB, Firebase. I also use HuggingFace Transformers, LangChain, Gradio, and Google Cloud for end-to-end deployment.",
+        "My core stack includes JavaScript, React.js, Node.js, Express.js, MongoDB, Redux Toolkit, Tailwind CSS, Python, XGBoost, scikit-learn, TensorFlow, and Keras. I also work with Firebase Auth, Google OAuth, OpenRouter, Gemini API, Cloudinary, Razorpay, and Render for full-stack deployment.",
     },
     {
       question: "How do you usually approach a new problem or project?",
       answer:
-        "I start with the business goal and deployment constraints, then design a modular pipeline, validate it with clear metrics, and iterate toward reliability before release. I prioritise measurable impact over complexity — simpler systems that work reliably in production beat complex systems that are fragile.",
+        "I start with the user problem and the product goal, then design the architecture, implement the working flow, and iterate toward reliability and a polished experience. I like building systems that are practical, scalable, and easy to use.",
     },
     {
       question: "Are you open to internships, research collaborations, or freelance work?",
       answer:
-        "Yes — I am actively open to AI/ML internships, deep-tech research collaborations, and selective freelance projects that align with my expertise. The best way to start a conversation is via email at kansalbhavya27@gmail.com or kansalbhavya20@icloud.com.",
+        "Yes — I am actively open to SDE roles, AI/ML internships, full-stack opportunities, and collaborations on impactful projects. The best way to start a conversation is via email at dishadewangan0109@gmail.com or phone at +91-9131752343.",
     },
     {
       question: "Do you contribute to open-source or publish any research?",
       answer:
-        "I actively contribute to open-source AI tooling and maintain several public repositories on GitHub (github.com/BhavyaKansal20). While I have not yet published formal research papers, I am engaged in project-level research at TIET and through industrial training at IIT & NIELIT Ropar, with ambitions to publish in applied ML domains.",
+        "I maintain a growing set of public repositories on GitHub (github.com/DishaDewangan) and enjoy building practical products that combine software engineering and AI. I am also continuing to deepen my knowledge of DSA, system design, and Generative AI through hands-on projects.",
     },
     {
       question: "What sets you apart from other developers?",
       answer:
-        "I operate at the intersection of research depth and production discipline. I do not just build prototypes — I engineer systems with reliability, observability, and user impact in mind. My multi-disciplinary background across AI, IoT, robotics, and full-stack development lets me architect solutions that span hardware to cloud.",
+        "I bring together strong fundamentals in software development and AI/ML with the ability to ship polished products end-to-end. My background lets me switch comfortably between frontend, backend, APIs, databases, and model integrations without losing sight of the user experience.",
     },
     {
       question: "How can I contact you or view your resume?",
       answer:
-        "You can reach me at kansalbhavya27@gmail.com (primary) or kansalbhavya20@icloud.com (secondary). My resume is downloadable directly from this portfolio — click 'View Resume' in the hero section. You can also connect on LinkedIn at linkedin.com/in/bhavyakansal20.",
+        "You can reach me at dishadewangan0109@gmail.com or call +91-9131752343. My resume is downloadable directly from this portfolio — click 'View Resume' in the hero section. You can also connect on LinkedIn at linkedin.com/in/disha-dewangan.",
     },
   ];
 
@@ -69,7 +69,7 @@ const FAQ = () => {
               Everything you might want to know — and if something isn't covered here, a quick email is the
               fastest way to reach me.
             </p>
-            <a href="mailto:kansalbhavya27@gmail.com" target="_blank" rel="noopener noreferrer">
+            <a href="mailto:dishadewangan0109@gmail.com" target="_blank" rel="noopener noreferrer">
               <Button className="mt-6 rounded-full gap-2 px-6 py-5 text-sm font-medium">
                 Ask me directly
                 <ArrowUpRight className="w-4 h-4" />

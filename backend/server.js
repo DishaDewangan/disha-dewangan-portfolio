@@ -32,7 +32,7 @@ const CACHE_TTL_MS = 60_000;
 
 const DEFAULT_GOOGLE_PROFILE = {
   headline: "Google Developer Program Member",
-  location: "Patiala, Punjab, India",
+  location: "Amaravati, Andhra Pradesh, India",
   experience: "Early Career (0 - 5 years)",
   totalBadges: 0,
   favoriteBadges: [],
@@ -133,7 +133,7 @@ const parseGoogleProfile = (raw) => {
 
   return {
     headline: headlineLine.replace(/^#+\s*/, "") || "Google Developer Program Member",
-    location: cityIndex > -1 ? nextNonEmpty(cityIndex + 1) : "Patiala, Punjab, India",
+    location: cityIndex > -1 ? nextNonEmpty(cityIndex + 1) : "Amaravati, Andhra Pradesh, India",
     experience: expIndex > -1 ? nextNonEmpty(expIndex + 1) : "Early Career (0 - 5 years)",
     totalBadges: allBadges.length,
     favoriteBadges: favoriteBadges.slice(0, 10),
@@ -184,11 +184,11 @@ const fetchGitHubViaGraphql = async (username) => {
 };
 
 app.get("/health", (_, res) => {
-  res.json({ ok: true, service: "bhavya-live-api", time: new Date().toISOString() });
+  res.json({ ok: true, service: "disha-live-api", time: new Date().toISOString() });
 });
 
 app.get("/api/github-contributions", async (req, res) => {
-  const user = String(req.query.user || "BhavyaKansal20");
+  const user = String(req.query.user || "DishaDewangan");
   const cached = cache.github.get(user);
 
   if (cached && Date.now() - cached.timestamp < CACHE_TTL_MS) {
@@ -242,8 +242,8 @@ app.get("/api/google-profile", async (_, res) => {
   }
 
   const sources = [
-    `https://r.jina.ai/http://g.dev/BhavyaKansal20?ts=${Date.now()}`,
-    `https://r.jina.ai/http://developers.google.com/profile/u/BhavyaKansal20?hl=en&ts=${Date.now()}`,
+    `https://r.jina.ai/http://g.dev/DishaDewangan?ts=${Date.now()}`,
+    `https://r.jina.ai/http://developers.google.com/profile/u/DishaDewangan?hl=en&ts=${Date.now()}`,
   ];
 
   try {
@@ -287,6 +287,6 @@ app.get("/api/google-profile", async (_, res) => {
 
 loadGoogleSnapshot().finally(() => {
   app.listen(PORT, () => {
-    console.log(`bhavya-live-api running on http://localhost:${PORT}`);
+    console.log(`disha-live-api running on http://localhost:${PORT}`);
   });
 });

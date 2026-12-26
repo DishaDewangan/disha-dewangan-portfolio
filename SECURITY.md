@@ -21,8 +21,8 @@ Please report responsibly.
 
 ## 📧 Contact
 
-Maintainer: **Bhavya Kansal**
-🌐 https://bhavyakansal.dev
+Maintainer: **Disha Dewangan**
+🌐 https://disha-dewangan-portfolio.vercel.app
 
 ---
 

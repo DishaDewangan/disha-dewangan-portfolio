@@ -1,5 +1,305 @@
 [
   {
+    "id": "matchhire",
+    "title": "MatchHire",
+    "description": "Full-stack job portal with role-based Applicant and Admin dashboards for recruiters and job seekers.",
+    "fullDescription": "MatchHire is a MERN-based job portal developed during Disha's Full Stack Web Developer internship at Unified Mentor Pvt. Ltd. It provides separate Applicant and Admin workflows, application tracking, job posting, and user management through a secure role-based architecture.",
+    "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "tags": ["MERN", "Job Portal", "RBAC"],
+    "techStack": [
+      "MongoDB",
+      "Express.js",
+      "React.js (Vite)",
+      "Node.js",
+      "Mongoose",
+      "Redux Toolkit",
+      "React Router",
+      "JWT",
+      "Bcrypt",
+      "Tailwind CSS",
+      "ShadCN UI",
+      "Axios",
+      "Framer Motion",
+      "Multer",
+      "Cloudinary",
+      "Render"
+    ],
+    "category": "Live Projects",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/MatchHire----Job-Hunting-Recruitment-Platform",
+    "liveUrl": "https://matchhire-job-hunting-recruitment.onrender.com/",
+    "features": [
+      "Applicant and Admin role-based dashboards",
+      "15+ REST API endpoints for jobs, applications, companies, and users",
+      "Four Mongoose data models: User, Company, Job, and Application",
+      "JWT authentication, bcrypt hashing, RBAC, and protected middleware routes",
+      "Redux Toolkit state management persisted across 10+ pages"
+    ],
+    "challenges": [
+      "Designing distinct recruiter and job seeker workflows without duplicating business logic",
+      "Keeping application state consistent across protected dashboard pages",
+      "Modeling job and application relationships for full CRUD workflows"
+    ],
+    "metrics": [
+      { "value": "2", "label": "Dashboards", "description": "Applicant and Admin workflows" },
+      { "value": "15+", "label": "REST APIs", "description": "Core job portal endpoints" },
+      { "value": "4", "label": "Data Models", "description": "User, Company, Job, Application" }
+    ],
+    "implementation": {
+      "approach": "Built a role-aware MERN application with a REST API layer, Mongoose models, JWT middleware, and Redux Toolkit state shared across the portal dashboards.",
+      "technologies": [
+        { "name": "MERN", "reason": "End-to-end JavaScript stack for rapid full-stack product development" },
+        { "name": "JWT and RBAC", "reason": "Securely separates Applicant and Admin permissions" },
+        { "name": "Mongoose", "reason": "Defines and relates the four portal data models" }
+      ]
+    },
+    "architecture": "React dashboards -> Redux Toolkit -> Express REST APIs -> JWT/RBAC middleware -> Mongoose models -> MongoDB",
+    "documentation": { "overview": "Resume-featured full-stack job hunting and recruitment platform." }
+  },
+  {
+    "id": "intervue",
+    "title": "Intervue",
+    "description": "GenAI-powered SaaS interview platform with resume parsing, voice-driven interviews, feedback, and analytics.",
+    "fullDescription": "Intervue is a MERN-based AI interview agent that parses PDF resumes and generates five LLM-based questions per session in Technical and HR modes. It adapts difficulty by role and experience, supports voice-driven Q&A, and provides AI feedback, reports, history, and analytics.",
+    "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=80",
+    "images": ["https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=80"],
+    "tags": ["GenAI", "Interview Agent", "SaaS"],
+    "techStack": ["React.js", "Node.js", "Express.js", "MongoDB", "Firebase Auth", "OpenRouter API", "Razorpay", "Render"],
+    "category": "Live Projects",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/Intervue",
+    "features": [
+      "PDF resume parsing with five tailored questions per session",
+      "Technical and HR interview modes with escalating difficulty",
+      "Voice-driven question and answer experience",
+      "AI feedback, downloadable PDF reports, history, and analytics",
+      "Firebase Google OAuth, three-tier Razorpay credits, and Render deployment"
+    ],
+    "challenges": [
+      "Coordinating timed interview state with voice input and generated follow-up feedback",
+      "Balancing LLM-generated questions against role and experience context",
+      "Connecting credit purchases, authentication, reports, and interview history into one flow"
+    ],
+    "metrics": [
+      { "value": "5", "label": "Questions", "description": "Generated per interview session" },
+      { "value": "2", "label": "Modes", "description": "Technical and HR" },
+      { "value": "3", "label": "Credit Tiers", "description": "Razorpay-powered system" }
+    ],
+    "implementation": {
+      "approach": "Implemented a full-stack interview workflow around resume context, OpenRouter generation, timed sessions, voice interaction, payment credits, and report persistence.",
+      "technologies": [
+        { "name": "OpenRouter API", "reason": "Generates interview questions and AI-driven feedback" },
+        { "name": "Firebase Auth", "reason": "Provides Google OAuth authentication" },
+        { "name": "Razorpay", "reason": "Powers the three-tier interview credit system" }
+      ]
+    },
+    "architecture": "Resume upload -> parser/context builder -> OpenRouter -> timed voice interview -> feedback/report service -> history and analytics",
+    "documentation": { "overview": "AI interview preparation SaaS built for realistic, adaptive practice." }
+  },
+  {
+    "id": "learnitt",
+    "title": "LearnItt",
+    "description": "AI-powered learning management system with Student and Instructor dashboards, smart search, and course purchases.",
+    "fullDescription": "LearnItt is a MERN learning management system with separate Student and Instructor dashboards. It combines Gemini API smart search, Google OAuth 2.0, Razorpay course purchases, Cloudinary media storage, and responsive Tailwind UI into a complete learning workflow.",
+    "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1400&q=80",
+    "images": ["https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1400&q=80"],
+    "tags": ["LMS", "Gemini API", "MERN"],
+    "techStack": ["React.js", "Node.js", "Express.js", "MongoDB", "Gemini API", "Razorpay", "Redux Toolkit", "Cloudinary", "Multer", "Tailwind CSS"],
+    "category": "Live Projects",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/LearnItt",
+    "features": [
+      "Student and Instructor role-based dashboards",
+      "Gemini API smart search reducing lookup time by 40%",
+      "Google OAuth 2.0 authentication and Razorpay course purchases",
+      "Cloudinary media storage with Multer uploads",
+      "Redux Toolkit state management across 10+ pages"
+    ],
+    "challenges": [
+      "Maintaining different course creation and consumption permissions",
+      "Combining AI search, media uploads, and paid course access in one platform",
+      "Optimizing the responsive interface for faster page loads"
+    ],
+    "metrics": [
+      { "value": "40%", "label": "Faster Lookup", "description": "Gemini smart search improvement" },
+      { "value": "100+", "label": "Users", "description": "Course purchase workflow" },
+      { "value": "12+", "label": "REST APIs", "description": "Core LMS endpoints" }
+    ],
+    "implementation": {
+      "approach": "Architected two role-based product surfaces over a MERN API, adding Gemini-powered discovery, persistent Redux state, cloud media uploads, and payment-backed course access.",
+      "technologies": [
+        { "name": "Gemini API", "reason": "Adds natural-language smart search across learning content" },
+        { "name": "Cloudinary and Multer", "reason": "Handles course and instructor media uploads" },
+        { "name": "Razorpay", "reason": "Supports paid course purchases" }
+      ]
+    },
+    "architecture": "Student/Instructor dashboards -> React/Redux -> Express APIs -> MongoDB -> Gemini, Razorpay, and Cloudinary integrations",
+    "documentation": { "overview": "Role-based AI learning platform for students and instructors." }
+  },
+  {
+    "id": "agenthive",
+    "title": "AgentHive",
+    "description": "Production-ready multi-agent AI platform with specialized LangGraph agents, RAG, Redis memory, Docker, and AWS deployment.",
+    "fullDescription": "AgentHive is a microservices-based multi-agent AI platform composed of Gateway, Chat, Agent, and Auth services. It orchestrates five specialized agents through LangGraph, combines tool calling with a Qdrant-backed RAG pipeline, and manages session memory with Redis.",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=80",
+    "images": ["https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=80"],
+    "tags": ["Multi-Agent AI", "LangGraph", "RAG"],
+    "techStack": ["MERN", "LangChain", "LangGraph", "Qdrant", "Redis", "AWS", "Docker", "GitHub Actions"],
+    "category": "Live Projects",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/AgentHive",
+    "features": [
+      "Five specialized agents orchestrated with LangGraph",
+      "Gateway, Chat, Agent, and Auth microservices",
+      "Qdrant vector search and RAG retrieval pipeline",
+      "Redis-backed session and memory management",
+      "Dockerized AWS deployment with CI/CD"
+    ],
+    "challenges": [
+      "Routing requests across specialized agents while preserving conversation context",
+      "Coordinating multiple services with shared authentication and state",
+      "Combining RAG retrieval, tool calls, and memory without leaking stale context"
+    ],
+    "metrics": [
+      { "value": "5", "label": "Specialized Agents", "description": "LangGraph-orchestrated task routing" },
+      { "value": "4", "label": "Microservices", "description": "Gateway, Chat, Agent, and Auth" },
+      { "value": "Qdrant", "label": "RAG Store", "description": "Redis-managed sessions" }
+    ],
+    "implementation": {
+      "approach": "Designed the platform as independently deployable services, with LangGraph controlling agent routing, tool execution, RAG retrieval, and Redis-backed session state.",
+      "technologies": [
+        { "name": "LangGraph", "reason": "Orchestrates autonomous multi-agent task routing" },
+        { "name": "Qdrant", "reason": "Stores and retrieves contextual knowledge for RAG" },
+        { "name": "Redis", "reason": "Maintains session state and conversational memory" }
+      ]
+    },
+    "architecture": "Client -> Gateway/Auth -> Chat and Agent services -> LangGraph agents -> Tools/RAG -> Qdrant and Redis",
+    "documentation": { "overview": "Microservices platform for autonomous, retrieval-augmented multi-agent workflows." }
+  },
+  {
+    "id": "greenfield",
+    "title": "GreenField",
+    "description": "AI-powered agriculture assistant for crop recommendation, soil and plant classification, fertilizer guidance, weather, and farmer activity.",
+    "fullDescription": "GreenField combines crop recommendation, soil image classification with Grad-CAM, plant disease detection, NPK fertilizer guidance, city weather lookup, and a farmer activity dashboard. It unifies machine learning and deep learning workflows in a Flask application backed by SQLite.",
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1400&q=80",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1400&q=80"],
+    "tags": ["AgriTech", "Flask", "Computer Vision"],
+    "techStack": ["Python", "Flask", "Scikit-learn", "TensorFlow", "Keras", "PyTorch", "SQLite", "Grad-CAM"],
+    "category": "Live Projects",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/GreenField",
+    "features": [
+      "Crop recommendation from soil and weather inputs",
+      "Soil image classification with Grad-CAM explainability",
+      "Leaf plant-disease detection",
+      "Crop-specific NPK fertilizer recommendations",
+      "City weather lookup and account-based farmer activity dashboard"
+    ],
+    "challenges": [
+      "Combining tabular recommendations with multiple image classification workflows",
+      "Presenting agricultural insights in an understandable, actionable interface",
+      "Keeping weather, disease, and fertilizer guidance connected within one account"
+    ],
+    "metrics": [
+      { "value": "7", "label": "Input Features", "description": "N, P, K, temperature, humidity, pH, and rainfall" },
+      { "value": "4", "label": "AI Modules", "description": "Crop, soil, disease, and fertilizer guidance" },
+      { "value": "SQLite", "label": "Activity Store", "description": "Account-based farmer history" }
+    ],
+    "implementation": {
+      "approach": "Built a Flask application around separate agricultural ML workflows, using explainable image classification and account-level persistence for practical farm guidance.",
+      "technologies": [
+        { "name": "Flask", "reason": "Serves the agricultural dashboard and prediction routes" },
+        { "name": "Scikit-learn", "reason": "Supports crop and fertilizer recommendation models" },
+        { "name": "TensorFlow and PyTorch", "reason": "Support soil and plant disease image classification" }
+      ]
+    },
+    "architecture": "Farmer dashboard -> Flask APIs -> soil/crop/weather models -> SQLite activity and account state",
+    "documentation": { "overview": "AI-powered agriculture assistant covering crop, soil, disease, fertilizer, and weather workflows." }
+  },
+  {
+    "id": "calorix",
+    "title": "CaloriX",
+    "description": "Calories burnt prediction system comparing regression models across seven physiological features.",
+    "fullDescription": "CaloriX is an ML regression system that predicts calories burnt from seven physiological features. It compares XGBoost, Linear Regression, and Random Forest, reaching 99.94% R2 accuracy with XGBoost and MAE under 1.5 kcal on 15,000 records.",
+    "image": "/homeprediction.png",
+    "images": ["/homeprediction.png"],
+    "tags": ["Machine Learning", "XGBoost", "Regression"],
+    "techStack": ["Python", "XGBoost", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
+    "category": "ML/Datasets",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/Calorix",
+    "features": [
+      "Calories prediction from seven physiological features",
+      "Comparison of XGBoost, Linear Regression, and Random Forest",
+      "EDA and feature engineering across 15,000 records",
+      "80-20 train-test validation with overfitting checks"
+    ],
+    "challenges": [
+      "Selecting the model with strong accuracy while controlling the train-test gap",
+      "Turning physiological data into interpretable exploratory visualizations",
+      "Validating the regression system with both R2 and MAE metrics"
+    ],
+    "metrics": [
+      { "value": "99.94%", "label": "R2 Accuracy", "description": "XGBoost regression result" },
+      { "value": "<1.5", "label": "MAE", "description": "Calories error in kcal" },
+      { "value": "15,000", "label": "Records", "description": "Data used for analysis" },
+      { "value": "0.0002", "label": "R2 Gap", "description": "Train-test validation gap" }
+    ],
+    "implementation": {
+      "approach": "Preprocessed the dataset, performed EDA and feature engineering, compared three regression models, and validated generalization with an 80-20 split.",
+      "technologies": [
+        { "name": "XGBoost", "reason": "Delivered the strongest regression performance" },
+        { "name": "Pandas and NumPy", "reason": "Supported preprocessing and numerical analysis" },
+        { "name": "Matplotlib and Seaborn", "reason": "Made feature relationships and model behavior inspectable" }
+      ]
+    },
+    "architecture": "Physiological dataset -> preprocessing and feature engineering -> model comparison -> R2/MAE validation",
+    "documentation": { "overview": "Resume-featured regression system for calories burnt prediction." }
+  },
+  {
+    "id": "visionwrite",
+    "title": "VisionWrite",
+    "description": "Deep learning image captioning system using an InceptionV3 CNN encoder and LSTM decoder.",
+    "fullDescription": "VisionWrite combines a pre-trained InceptionV3 CNN encoder with an LSTM decoder to generate captions for images. It was trained on Flickr8K with 8,000 images and supports both Greedy and Beam Search caption generation, evaluated using BLEU-1 and BLEU-2.",
+    "image": "/deeplearning.png",
+    "images": ["/deeplearning.png"],
+    "tags": ["Computer Vision", "TensorFlow", "LSTM"],
+    "techStack": ["Python", "TensorFlow", "Keras", "InceptionV3", "CNN", "LSTM", "Flickr8K"],
+    "category": "ML/Datasets",
+    "featured": true,
+    "githubUrl": "https://github.com/DishaDewangan/visionwrite-app",
+    "features": [
+      "Pre-trained InceptionV3 image encoder",
+      "LSTM sequence decoder for caption generation",
+      "Greedy Search and Beam Search decoding",
+      "Training and evaluation on the Flickr8K dataset",
+      "BLEU-1 and BLEU-2 evaluation metrics"
+    ],
+    "challenges": [
+      "Bridging visual feature embeddings with sequential language generation",
+      "Comparing decoding strategies for caption quality",
+      "Preparing image and caption data for stable training"
+    ],
+    "metrics": [
+      { "value": "8,000", "label": "Images", "description": "Flickr8K training dataset" },
+      { "value": "2", "label": "Decoders", "description": "Greedy and Beam Search" },
+      { "value": "2", "label": "BLEU Metrics", "description": "BLEU-1 and BLEU-2" }
+    ],
+    "implementation": {
+      "approach": "Extracted image features with InceptionV3 and trained an LSTM decoder to generate token sequences, then compared Greedy and Beam Search outputs.",
+      "technologies": [
+        { "name": "InceptionV3", "reason": "Provides rich pre-trained visual representations" },
+        { "name": "LSTM", "reason": "Models the sequential structure of captions" },
+        { "name": "Keras", "reason": "Simplifies model training and evaluation" }
+      ]
+    },
+    "architecture": "Flickr8K image -> InceptionV3 CNN features -> LSTM decoder -> Greedy/Beam Search caption -> BLEU evaluation",
+    "documentation": { "overview": "Deep learning image captioning project for visual-language generation." }
+  },
+  {
     "id": "healthy-ai",
     "title": "Healthy AI",
     "description": "Live AI health intelligence platform for heart, diabetes, and brain tumor risk workflows.",
@@ -28,7 +328,7 @@
     ],
     "category": "Live Projects",
     "featured": true,
-    "githubUrl": "https://github.com/BhavyaKansal20/healthy-ai.git",
+    "githubUrl": "https://github.com/DishaDewangan/healthy-ai.git",
     "liveUrl": "https://healthyai-dlog.onrender.com",
     "features": [
       "Heart disease prediction with Gradient Boosting",
@@ -128,8 +428,8 @@
     ],
     "category": "Live Projects",
     "featured": true,
-    "githubUrl": "https://github.com/BhavyaKansal20/ChromaCrystal_UHD.git",
-    "liveUrl": "https://bhavyakansal20-chromacrystal-uhd.hf.space",
+    "githubUrl": "https://github.com/DishaDewangan/ChromaCrystal_UHD.git",
+    "liveUrl": "https://github.com/DishaDewangan/ChromaCrystal_UHD",
     "features": [
       "Colorizes vintage black and white photographs using DeOldify",
       "Restores and enhances facial details using GFPGAN",
@@ -186,16 +486,16 @@
     }
   },
   {
-    "id": "aagni-assistant",
-    "title": "AAgni Chatbot",
-    "description": "A production-ready, premium multimodal AI assistant for India.",
-    "fullDescription": "A production-ready, premium multimodal AI assistant for India — powered by Sarvam AI for text & voice, and OpenRouter (Gemini) for vision. Built with Next.js 15, NextAuth, PostgreSQL, Framer Motion, and a deep saffron glassmorphism UI.",
+    "id": "ai-chatbot-platform",
+    "title": "AI Chatbot Platform",
+    "description": "A production-ready multimodal AI chatbot platform with conversational and vision-enabled features.",
+    "fullDescription": "A deployable AI chatbot platform that combines conversational workflows, voice and vision features, and secure user sessions. Built with Next.js, OpenRouter integrations, and a responsive UI layer for polished interactions.",
     "image": "https://images.unsplash.com/photo-1611746872915-64382b5c76da?auto=format&fit=crop&w=1400&q=80",
     "images": [
       "https://images.unsplash.com/photo-1611746872915-64382b5c76da?auto=format&fit=crop&w=1400&q=80"
     ],
     "tags": [
-      "AI Assistant",
+      "AI Chatbot",
       "Next.js",
       "Multimodal"
     ],
@@ -204,19 +504,18 @@
       "NextAuth",
       "PostgreSQL",
       "Framer Motion",
-      "Sarvam AI",
       "OpenRouter",
       "TypeScript",
       "Jupyter Notebook"
     ],
     "category": "Codes",
     "featured": false,
-    "githubUrl": "https://github.com/BhavyaKansal20/AAGNIChatbot.git",
+    "githubUrl": "https://github.com/DishaDewangan",
     "features": [
-      "Sarvam AI integration for text and voice",
-      "OpenRouter (Gemini) integration for vision",
-      "Next.js 15, NextAuth, and PostgreSQL backend",
-      "Deep saffron glassmorphism UI with Framer Motion"
+      "Conversational chatbot with voice and vision extensions",
+      "OpenRouter integration for advanced model responses",
+      "Next.js frontend with animated UI and secure user flows",
+      "PostgreSQL backend for session and state management"
     ],
     "challenges": [
       "Managing robust conversational state over Telegram polling sessions",
@@ -254,7 +553,7 @@
     "documentation": {
       "overview": "Telegram automation assistant for applied NLP and speech generation."
     },
-    "liveUrl": "https://aagni-ai.vercel.app"
+    "liveUrl": "https://dishadewangan.dev"
   },
   {
     "id": "deepfake-scanner",
@@ -286,8 +585,8 @@
     ],
     "category": "Live Projects",
     "featured": true,
-    "githubUrl": "https://github.com/BhavyaKansal20/DeepFake-Detector.git",
-    "liveUrl": "https://bhavyakansal20-deepfake-detector.streamlit.app",
+    "githubUrl": "https://github.com/DishaDewangan/DeepFake-Detector.git",
+    "liveUrl": "https://github.com/DishaDewangan/DeepFake-Detector",
     "features": [
       "95.8% Accurate Face-Swap Detection trained on FaceForensics++",
       "98.1% AUC-ROC GAN-based synthetic image detection on CIFAKE",
@@ -378,8 +677,8 @@
     ],
     "category": "Live Projects",
     "featured": true,
-    "githubUrl": "https://github.com/BhavyaKansal20/SignLang-AI.git",
-    "liveUrl": "https://bhavyakansal20-signlang-ai.hf.space",
+    "githubUrl": "https://github.com/DishaDewangan/SignLang-AI.git",
+    "liveUrl": "https://github.com/DishaDewangan/SignLang-AI",
     "features": [
       "Dual-hand skeletons and 21 landmark MediaPipe tracking",
       "3-layer PyTorch LSTM model with 99.9% validation accuracy",
@@ -460,8 +759,8 @@
     ],
     "category": "Live Projects",
     "featured": true,
-    "githubUrl": "https://github.com/BhavyaKansal20/ML_HousePricePrediction.git",
-    "liveUrl": "https://bhavyakansal20-mlhousepriceprediction.streamlit.app",
+    "githubUrl": "https://github.com/DishaDewangan/ML_HousePricePrediction.git",
+    "liveUrl": "https://github.com/DishaDewangan/ML_HousePricePrediction",
     "features": [
       "Interactive house price prediction interface",
       "Model comparison across Random Forest and Decision Tree",
@@ -541,7 +840,7 @@
     ],
     "category": "Live Projects",
     "featured": true,
-    "githubUrl": "https://github.com/BhavyaKansal20/RetiNex_AI.git",
+    "githubUrl": "https://github.com/DishaDewangan/RetiNex_AI.git",
     "features": [
       "Diabetic Retinopathy severity classification",
       "GradCAM explainability heatmaps",
@@ -622,7 +921,7 @@
     ],
     "category": "ML/Datasets",
     "featured": false,
-    "githubUrl": "https://github.com/BhavyaKansal20/MachineLearning.git",
+    "githubUrl": "https://github.com/DishaDewangan/MachineLearning.git",
     "features": [
       "Model experiments",
       "Notebook-based learning",
@@ -689,7 +988,7 @@
     ],
     "category": "ML/Datasets",
     "featured": false,
-    "githubUrl": "https://github.com/BhavyaKansal20/DeepLearning.git",
+    "githubUrl": "https://github.com/DishaDewangan/DeepLearning.git",
     "features": [
       "Structured notebook index across core DL domains",
       "ANN, CNN, RNN, and sequence-model learning tracks",
@@ -762,7 +1061,7 @@
     ],
     "category": "ML/Datasets",
     "featured": false,
-    "githubUrl": "https://github.com/BhavyaKansal20/Datasets.git",
+    "githubUrl": "https://github.com/DishaDewangan/Datasets.git",
     "features": [
       "Dataset references",
       "Training data organization",
@@ -830,7 +1129,7 @@
     ],
     "category": "Codes",
     "featured": false,
-    "githubUrl": "https://github.com/BhavyaKansal20/Certificate-Verifier",
+    "githubUrl": "https://github.com/DishaDewangan/Certificate-Verifier",
     "features": [
       "Intelligent OCR-based document feature extraction",
       "Deterministic SHA-256 cryptographic document hashing",
@@ -908,7 +1207,7 @@
     ],
     "category": "Codes",
     "featured": false,
-    "githubUrl": "https://github.com/BhavyaKansal20/neurolock-ai-",
+    "githubUrl": "https://github.com/DishaDewangan/neurolock-ai-",
     "features": [
       "Accurate face detection with ResNet-10 SSD DNN",
       "Classroom Mode supporting multi-student tracking",

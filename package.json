@@ -14,7 +14,7 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
-    "refresh:github": "node scripts/fetch-github-contributions.mjs BhavyaKansal20"
+    "refresh:github": "node scripts/fetch-github-contributions.mjs DishaDewangan"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

@@ -28,21 +28,21 @@ const Hero = () => {
 
         {/* Left content */}
         <div className={`space-y-7 ${heroVisible ? "scroll-animate" : "opacity-0"}`}>
-          <span className="eyebrow">Portfolio — Bhavya Kansal</span>
+          <span className="eyebrow">Portfolio — Disha Dewangan</span>
 
-          <h1 className="display-heading text-[2.35rem] leading-[1.05] sm:text-5xl md:text-6xl font-bold">
-            Building production-ready AI systems across machine learning, computer vision & intelligent automation.
+          <h1 className="display-heading text-[2.4rem] leading-[1.02] sm:text-5xl md:text-6xl font-bold">
+            Building full-stack products and AI-powered web experiences that solve real-world problems.
           </h1>
 
           <p className="text-lg text-muted-foreground max-w-lg mt-5" style={{ textAlign: "justify" }}>
-            Hi, I'm <span className="text-foreground font-semibold">Bhavya Kansal</span>. I architect and
-            build scalable AI systems — machine-learning models, multimodal applications, and deep-tech
-            solutions for real-world engineering challenges.
+            Hi, I'm <span className="text-foreground font-semibold">Disha Dewangan</span>. I am a final-year
+            Computer Science student specializing in AI/ML, with hands-on experience building MERN apps,
+            GenAI platforms, and machine learning systems.
           </p>
 
           <p className="text-sm text-muted-foreground max-w-xl" style={{ textAlign: "justify" }}>
-            Based in Patiala, Punjab — pursuing B.Tech in Data Science & AI at TIET. I work across AI/ML
-            engineering, research, and collaborations within the TIET ecosystem and beyond.
+            Based in Amaravati, Andhra Pradesh, I’m pursuing B.Tech in CSE (AI/ML) at SRM University AP and
+            enjoying the intersection of full-stack development, intelligent systems, and impactful product building.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-1">
@@ -55,13 +55,15 @@ const Hero = () => {
               <ArrowRight className="w-5 h-5" />
             </Button>
             <Button
+              asChild
               size="lg"
               variant="outline"
               className="rounded-full gap-2 px-8 py-6 text-base font-medium border-2 border-black dark:border-white hover:bg-black hover:text-white hover:border-white dark:hover:bg-white dark:hover:text-black dark:hover:border-black"
-              onClick={() => window.open("/Bhavya-Kansal-Resume.pdf", "_blank")}
             >
-              View Resume
-              <Download className="w-5 h-5" />
+              <a href="/resume.pdf" target="_blank" rel="noreferrer noopener">
+                View Resume
+                <Download className="w-5 h-5" />
+              </a>
             </Button>
           </div>
         </div>
@@ -71,12 +73,12 @@ const Hero = () => {
           <div className="relative rounded-3xl overflow-hidden shadow-2xl group">
             <div className="rounded-3xl p-1 bg-white/60 dark:bg-black/30 relative">
               <img
-                src="/Bhavya-Kansal-PFP.jpg?v=20260509"
-                alt="Bhavya Kansal — AI Systems Architect & Developer"
+                src="/dishaphoto.jpeg"
+                alt="Disha Dewangan — Full Stack Developer & AI/ML Engineer"
                 loading="eager"
                 decoding="async"
                 {...({ fetchpriority: "high" } as Record<string, string>)}
-                className="w-full h-[440px] sm:h-[500px] md:h-[560px] object-cover object-top rounded-2xl transition-transform duration-500 group-hover:scale-[1.04]"
+                className="w-full aspect-[4/5] object-cover object-top rounded-2xl transition-transform duration-500 group-hover:scale-[1.04]"
               />
               {/* Dark-mode vignette */}
               <div
@@ -97,8 +99,8 @@ const Hero = () => {
 
             {/* Bottom overlay — no phone, no availability badge */}
             <div className="absolute bottom-4 left-4 right-4 rounded-2xl p-6 text-white">
-              <p className="text-lg font-semibold text-white/80">AI/ML · Research & Collaborations</p>
-              <p className="text-sm text-white/80 mt-2">जय श्री राम 🙏❤️</p>
+              <p className="text-lg font-semibold text-white/80">MERN · AI/ML · GenAI</p>
+              <p className="text-sm text-white/80 mt-2">Open to SDE and AI/ML opportunities</p>
             </div>
           </div>
         </div>

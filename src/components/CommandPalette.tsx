@@ -32,12 +32,12 @@ interface Message {
 }
 
 const suggestionPills = [
-  "Show me his best projects",
-  "Open his resume",
-  "Open his GitHub",
-  "Explain his tech stack",
+  "Show me her best projects",
+  "Open her resume",
+  "Open her GitHub",
+  "Explain her tech stack",
   "Draft a collaboration plan",
-  "How can I contact Bhavya?",
+  "How can I contact Disha?",
 ];
 
 const CommandPalette = () => {
@@ -63,7 +63,7 @@ const CommandPalette = () => {
         {
           id: "welcome",
           sender: "bot",
-          text: "Hi! I am **AAGNI AI** — Bhavya's custom AI co-pilot. Ask me anything about his projects, experience, skills, links, or collaboration ideas. I can also open profiles, share contact details, and trigger quick actions.",
+          text: "Hi! I am Disha's portfolio assistant. Ask me anything about her projects, experience, skills, links, or collaboration ideas. I can also open profiles, share contact details, and trigger quick actions.",
           timestamp: new Date()
         }
       ]);
@@ -166,7 +166,7 @@ const CommandPalette = () => {
       // Build conversation context
       const historyContext = messages
         .slice(-6)
-        .map(m => `${m.sender === "user" ? "User" : "AAGNI"}: ${m.text}`)
+        .map(m => `${m.sender === "user" ? "User" : "Assistant"}: ${m.text}`)
         .join("\n");
       
       const compoundQuery = `[Conversation History]\n${historyContext}\n\n[Current User Question]\n${text}`;
@@ -210,25 +210,25 @@ const CommandPalette = () => {
   };
 
   const handleSuggestionClick = (suggestion: string) => {
-    if (suggestion === "Connect with Bhavya") {
+    if (suggestion === "Connect with Disha") {
       setMessages(prev => [
         ...prev,
         {
           id: Math.random().toString(36).substring(7),
           sender: "user",
-          text: "How can I connect with Bhavya?",
+          text: "How can I connect with Disha?",
           timestamp: new Date(),
           status: "read"
         },
         {
           id: Math.random().toString(36).substring(7),
           sender: "bot",
-          text: "You can reach out to Bhavya directly via these email addresses:\n\n✉️ **Primary Email:** [kansalbhavya27@gmail.com](mailto:kansalbhavya27@gmail.com)\n✉️ **Alternate Email:** [bhavyakansal20@icloud.com](mailto:bhavyakansal20@icloud.com)\n\nFeel free to write anytime!",
+          text: "You can reach out to Disha directly via email or phone:\n\n✉️ **Email:** [dishadewangan0109@gmail.com](mailto:dishadewangan0109@gmail.com)\n📞 **Phone:** [+91-9131752343](tel:+919131752343)\n\nFeel free to write anytime!",
           timestamp: new Date()
         }
       ]);
-    } else if (suggestion === "Get Resume") {
-      window.open('/Bhavya-Kansal-Resume.pdf', '_blank');
+    } else if (suggestion === "Open her resume") {
+      window.open('/resume.pdf', '_blank');
       setMessages(prev => [
         ...prev,
         {
@@ -241,7 +241,7 @@ const CommandPalette = () => {
         {
           id: Math.random().toString(36).substring(7),
           sender: "bot",
-          text: "Certainly! I've opened Bhavya's resume in a new tab. You can also [download it directly](/Bhavya-Kansal-Resume.pdf) for offline review.",
+          text: "Certainly! I've opened Disha's resume in a new tab. You can also [view it directly](/resume.pdf) for offline review.",
           timestamp: new Date()
         }
       ]);
@@ -258,34 +258,34 @@ const CommandPalette = () => {
         {
           id: Math.random().toString(36).substring(7),
           sender: "bot",
-          text: "Here are Bhavya's contact details:\n\n📬 **Primary Email:** [kansalbhavya27@gmail.com](mailto:kansalbhavya27@gmail.com)\n📬 **Alternate Email:** [bhavyakansal20@icloud.com](mailto:bhavyakansal20@icloud.com)\n\nClick either address to write directly!",
+          text: "Here are Disha's contact details:\n\n📬 **Email:** [dishadewangan0109@gmail.com](mailto:dishadewangan0109@gmail.com)\n📞 **Phone:** [+91-9131752343](tel:+919131752343)\n\nReach out anytime!",
           timestamp: new Date()
         }
       ]);
     } else if (type === "github") {
-      window.open('https://github.com/BhavyaKansal20', '_blank');
+      window.open('https://github.com/DishaDewangan', '_blank');
       setMessages(prev => [
         ...prev,
         {
           id: Math.random().toString(36).substring(7),
           sender: "bot",
-          text: "Opening Bhavya's [GitHub Profile](https://github.com/BhavyaKansal20) in a new tab. Look at his 12+ featured systems!",
+          text: "Opening Disha's [GitHub Profile](https://github.com/DishaDewangan) in a new tab. Take a look at her projects!",
           timestamp: new Date()
         }
       ]);
     } else if (type === "linkedin") {
-      window.open('https://linkedin.com/in/bhavyakansal20', '_blank');
+      window.open('https://linkedin.com/in/disha-dewangan', '_blank');
       setMessages(prev => [
         ...prev,
         {
           id: Math.random().toString(36).substring(7),
           sender: "bot",
-          text: "Opening Bhavya's [LinkedIn Profile](https://linkedin.com/in/bhavyakansal20) in a new tab. Let's connect!",
+          text: "Opening Disha's [LinkedIn Profile](https://linkedin.com/in/disha-dewangan) in a new tab. Let's connect!",
           timestamp: new Date()
         }
       ]);
     } else if (type === "resume") {
-      window.open('/Bhavya-Kansal-Resume.pdf', '_blank');
+      window.open('/resume.pdf', '_blank');
     }
   };
 
@@ -299,7 +299,7 @@ const CommandPalette = () => {
       {
         id: "welcome-" + Date.now(),
         sender: "bot",
-        text: "Conversation reset. Hi! I am **AAGNI AI**, Bhavya's intelligent portfolio co-pilot. Ask me anything, including links, actions, or detailed technical questions.",
+        text: "Conversation reset. Hi! I am Disha's portfolio assistant. Ask me anything, including links, actions, or detailed technical questions.",
         timestamp: new Date()
       }
     ]);
@@ -354,25 +354,20 @@ const CommandPalette = () => {
           <div className="flex items-center gap-3">
             <div className="relative w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-black/50 border border-white/10">
               <img 
-                src="/aagni-avatar.png" 
-                alt="AAGNI Avatar" 
-                className="w-full h-full object-contain"
+                src="/dishaphoto.jpeg" 
+                alt="Portfolio assistant avatar" 
+                className="w-full h-full object-cover"
               />
               <div className="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-[#10b981] border-2 border-black animate-pulse" />
             </div>
-            <div>
-              <h4 className="text-[15px] font-semibold tracking-wide text-white">
-                AAGNI AI
-              </h4>
-              <span className="text-[11px] text-cyan-400/80 flex items-center gap-1 font-medium">
-                <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 inline-block"></span>
-                context-aware assistant
-              </span>
-            </div>
+            <span className="text-[11px] text-cyan-400/80 flex items-center gap-1 font-medium">
+              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 inline-block"></span>
+              context-aware assistant
+            </span>
           </div>
           <div className="flex items-center gap-1">
             <a 
-              href="mailto:kansalbhavya27@gmail.com"
+              href="mailto:dishadewangan0109@gmail.com"
               className="p-2 rounded-full hover:bg-white/5 text-slate-400 hover:text-white transition-colors"
               title="Contact me"
             >
@@ -425,13 +420,13 @@ const CommandPalette = () => {
                   key={msg.id} 
                   className={`flex items-start ${isUser ? "justify-end" : "justify-start"}`}
                 >
-                  {/* Render 3D robot avatar next to AAGNI's bot messages (No borders!) */}
+{/* Render 3D robot avatar next to assistant bot messages (No borders!) */}
                   {!isUser && (
                     <div className="w-7 h-7 rounded-full flex-shrink-0 mr-2 mt-0.5 flex items-center justify-center relative overflow-hidden bg-transparent">
                       <img 
-                        src="/aagni-avatar.png" 
-                        alt="AAGNI Avatar" 
-                        className="w-full h-full object-contain"
+                          src="/dishaphoto.jpeg" 
+                          alt="Portfolio assistant avatar" 
+                          className="w-full h-full object-cover"
                       />
                     </div>
                   )}
@@ -462,9 +457,9 @@ const CommandPalette = () => {
               <div className="flex justify-start items-start">
                 <div className="w-7 h-7 rounded-full flex-shrink-0 mr-2 mt-0.5 flex items-center justify-center relative overflow-hidden bg-transparent">
                   <img 
-                    src="/aagni-avatar.png" 
-                    alt="AAGNI Avatar" 
-                    className="w-full h-full object-contain"
+                    src="/dishaphoto.jpeg" 
+                    alt="Portfolio assistant avatar" 
+                    className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="bg-[#161b22] text-slate-200 rounded-2xl px-4 py-3 min-w-[80px] border border-white/5">

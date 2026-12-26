@@ -3,7 +3,7 @@ import { VercelRequest, VercelResponse } from '@vercel/node';
 // Mock data for fallback
 const MOCK_PROFILE = {
   headline: "Google Developer Program Member",
-  location: "Patiala, Punjab, India",
+  location: "Amaravati, Andhra Pradesh, India",
   experience: "Early Career (0 - 5 years)",
   totalBadges: 8,
   favoriteBadges: [
@@ -127,7 +127,7 @@ function parseGoogleProfile(raw: string): GoogleDevProfile {
 
     return {
       headline: headlineLine.replace(/^#+\s*/, "") || "Google Developer Program Member",
-      location: cityIndex > -1 ? nextNonEmpty(cityIndex + 1) : "Patiala, Punjab, India",
+      location: cityIndex > -1 ? nextNonEmpty(cityIndex + 1) : "Amaravati, Andhra Pradesh, India",
       experience: expIndex > -1 ? nextNonEmpty(expIndex + 1) : "Early Career (0 - 5 years)",
       totalBadges: allBadges.length,
       favoriteBadges: favoriteBadges.slice(0, 10),
@@ -178,7 +178,7 @@ export default async function handler(
 
     // Try r.jina.ai with retries
     const jinaRes = await fetchWithRetry(
-      `https://r.jina.ai/http://g.dev/BhavyaKansal20?ts=${Date.now()}`,
+      `https://r.jina.ai/http://g.dev/DishaDewangan?ts=${Date.now()}`,
       {
         headers: {
           "Accept": "text/plain",

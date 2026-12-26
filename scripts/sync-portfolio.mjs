@@ -1,9 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 
-const GITHUB_USER = 'BhavyaKansal20';
-const LEETCODE_USER = 'BhavyaKansal20';
-const GFG_USER = 'kansalbhavya20';
+const GITHUB_USER = 'DishaDewangan';
+const LEETCODE_USER = 'DishaDewangan';
+const GFG_USER = 'dishadewangan47';
 
 const PROJECTS_JSON_PATH = 'src/data/projects.json';
 const GITHUB_CONTRIBUTIONS_PATH = 'public/github-contributions.json';
@@ -97,7 +97,7 @@ function parseGoogleProfile(raw) {
 
     return {
       headline: headlineLine.replace(/^#+\s*/, "") || "Google Developer Program Member",
-      location: cityIndex > -1 ? nextNonEmpty(cityIndex + 1) : "Patiala, Punjab, India",
+      location: cityIndex > -1 ? nextNonEmpty(cityIndex + 1) : "Amaravati, Andhra Pradesh, India",
       experience: expIndex > -1 ? nextNonEmpty(expIndex + 1) : "Early Career (0 - 5 years)",
       totalBadges: allBadges.length,
       favoriteBadges: favoriteBadges.slice(0, 10),

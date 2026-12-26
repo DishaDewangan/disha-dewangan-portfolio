@@ -1,5 +1,5 @@
 /**
- * aiActions — lets AAGNI AI *do* things, not just talk.
+ * aiActions — lets the portfolio assistant *do* things, not just talk.
  *
  * The model may append a single action block at the very end of its reply:
  *   <<ACTIONS>> goto:projects, open_resume <</ACTIONS>>
@@ -15,14 +15,14 @@
  */
 
 export const PROFILE_LINKS = {
-  github: "https://github.com/BhavyaKansal20",
-  linkedin: "https://linkedin.com/in/bhavyakansal20",
-  leetcode: "https://leetcode.com/u/BhavyaKansal20/",
-  gfg: "https://www.geeksforgeeks.org/profile/kansalbhavya20",
-  google: "https://g.dev/kansalbhavya20",
-  resume: "/Bhavya-Kansal-Resume.pdf",
-  emailPrimary: "kansalbhavya27@gmail.com",
-  emailSecondary: "kansalbhavya20@icloud.com",
+  github: "https://github.com/DishaDewangan",
+  linkedin: "https://linkedin.com/in/disha-dewangan",
+  leetcode: "https://leetcode.com/DishaDewangan",
+  gfg: "https://www.geeksforgeeks.org/profile/dishadewangan47",
+  google: "https://github.com/DishaDewangan",
+  resume: "/resume.pdf",
+  emailPrimary: "dishadewangan0109@gmail.com",
+  emailSecondary: "+919131752343",
 } as const;
 
 export interface ActionContext {

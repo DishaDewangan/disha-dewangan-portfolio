@@ -799,13 +799,44 @@ body.sheet-animating [data-sheet-content] {
     }
   }
 
-  .animate-preloader-logo-in {
+  .preloader-letter {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(0.5rem);
+    animation: preloader-letter-in 320ms ease forwards;
     will-change: transform, opacity;
-    animation: preloader-logo-pan-in 700ms cubic-bezier(.2,.8,.2,1) both;
+  }
+
+  .preloader-cursor {
+    display: inline-block;
+    width: 0.35em;
+    height: 1.05em;
+    margin-left: 0.2em;
+    background: currentColor;
+    border-radius: 999px;
+    animation: preloader-cursor-blink 750ms steps(1) infinite;
+    will-change: opacity;
+  }
+
+  @keyframes preloader-letter-in {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes preloader-cursor-blink {
+    0%, 50% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .animate-preloader-logo-in {
+    .preloader-letter,
+    .preloader-cursor {
       animation: none !important;
       opacity: 1 !important;
       transform: none !important;

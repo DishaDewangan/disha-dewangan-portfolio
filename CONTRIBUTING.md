@@ -1,7 +1,7 @@
 # 🤝 Contributing Guidelines
 
 Thank you for your interest in contributing 🚀
-This project is maintained by **Bhavya Kansal** and focuses on real-world AI applications.
+This project is maintained by **Disha Dewangan** and focuses on real-world AI applications.
 
 ---
 

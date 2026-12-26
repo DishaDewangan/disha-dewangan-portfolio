@@ -2,7 +2,7 @@
 import fs from "fs";
 import https from "https";
 
-const user = process.argv[2] || process.env.VITE_GITHUB_USERNAME || "BhavyaKansal20";
+const user = process.argv[2] || process.env.VITE_GITHUB_USERNAME || "DishaDewangan";
 const from = new Date();
 from.setFullYear(from.getFullYear() - 1);
 const to = new Date();

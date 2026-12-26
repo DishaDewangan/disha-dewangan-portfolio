@@ -165,8 +165,8 @@ const Navbar = () => {
 
           {/* Left — Logo */}
           <Link to="/" className="text-xl font-bold z-10 flex-shrink-0 tracking-tight">
-            <span className="text-foreground whitespace-nowrap">bhavya</span>
-            <span className="text-muted-foreground whitespace-nowrap">kansal.dev</span>
+            <span className="text-foreground whitespace-nowrap">disha</span>
+            <span className="text-muted-foreground whitespace-nowrap">dewangan.dev</span>
           </Link>
 
           {/* Center — Eyes */}
@@ -210,7 +210,7 @@ const Navbar = () => {
                 </a>
               ))}
               <ThemeToggle />
-              <a href="mailto:kansalbhavya27@gmail.com" target="_blank" rel="noopener noreferrer">
+              <a href="mailto:dishadewangan0109@gmail.com" target="_blank" rel="noopener noreferrer">
                 <Button className="rounded-full gap-2 px-6 py-2.5 text-sm font-medium bg-black text-white hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-200 ml-2">
                   Let's talk
                   <ArrowRight className="w-4 h-4" />
@@ -285,7 +285,7 @@ const Navbar = () => {
                             </a>
                           ))}
                           <a
-                            href="mailto:kansalbhavya27@gmail.com"
+                            href="mailto:dishadewangan0109@gmail.com"
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={closeMenu}

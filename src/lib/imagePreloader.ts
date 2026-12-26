@@ -19,6 +19,6 @@ export const preloadImages = async (imagePaths: string[]): Promise<void> => {
 // Extract thumbnail images from projects data
 export const getProjectThumbnails = (): string[] => {
   return [
-    "/Bhavya-Kansal-PFP.jpg"
+    "/dishaphoto.jpeg"
   ];
 };

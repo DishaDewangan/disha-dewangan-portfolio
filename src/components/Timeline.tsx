@@ -10,54 +10,92 @@ interface TimelineItem {
   period?: string;
   summary: string;
   tech: string[];
+  bullets?: string[];
+  details?: string[];
+  location?: string;
   logos?: string[];
   type?: "education" | "work" | "training";
 }
 
 const timelineData: TimelineItem[] = [
   {
-    date: "2023 - 2026",
-    title: "Diploma in Computer Science Engineering",
-    company: "Thapar Polytechnic College",
-    period: "2023 – 2026",
+    date: "Apr 2020 – May 2021",
+    title: "CBSE Class X",
+    company: "Krishna Public School",
+    period: "Apr 2020 – May 2021",
+    location: "Bhilai, Chhattisgarh",
     type: "education",
     summary:
-      "Built strong foundations in Python programming, data structures, algorithms, and practical software development — setting the stage for advanced AI systems engineering.",
-    tech: ["Python", "DSA", "Core CS", "Software Development", "C++"],
-    logos: ["/tpc_logo.png"],
+      "Completed the CBSE Class X Board examination through the All India Secondary School Examination (AISSE).",
+    tech: ["CBSE", "AISSE", "96%", "Academic Excellence"],
+    logos: [],
   },
   {
-    date: "JUN 2025 - AUG 2025",
-    title: "AI/ML & Cybersecurity Trainee",
-    company: "Thapar Polytechnic College",
-    period: "Jun 2025 – Aug 2025",
-    type: "training",
+    date: "Apr 2022 – May 2023",
+    title: "CBSE Class XII",
+    company: "Krishna Public School",
+    period: "Apr 2022 – May 2023",
+    location: "Bhilai, Chhattisgarh",
+    type: "education",
     summary:
-      "Completed intensive summer training in Python, AI/ML, and cybersecurity through practical labs, model implementation workshops, and security assessment mini-projects.",
-    tech: ["Python", "Machine Learning", "Cybersecurity", "Hands-on Labs"],
-    logos: ["/tpc_logo.png"],
+      "Completed the CBSE Class XII Board examination through the All India Senior School Certificate Examination (AISSCE).",
+    tech: ["CBSE", "AISSCE", "91%", "Academic Excellence"],
+    logos: [],
   },
   {
-    date: "JAN 2026 - JUL 2026",
-    title: "AI/ML Intern",
-    company: "IIT & NIELIT Ropar",
-    period: "Jan 2026 – Jul 2026",
+    date: "Aug 2023 – Present",
+    title: "B.Tech in Computer Science and Engineering (AI/ML)",
+    company: "SRM University AP",
+    period: "Aug 2023 – Present",
+    location: "Amaravati, Andhra Pradesh",
+    type: "education",
+    summary:
+      "Pursuing a B.Tech in Computer Science and Engineering with an AI/ML specialization. Current CGPA: 9.19/10 as of Semester 6.",
+    tech: ["AI/ML", "CGPA 9.19/10", "Software Engineering", "Web Technology"],
+    details: [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Database Management Systems",
+      "Operating Systems",
+      "Computer Networks",
+      "Machine Learning and Artificial Intelligence",
+      "Generative AI and Natural Language Processing",
+    ],
+    logos: [],
+  },
+  {
+    date: "June 2025 – Aug 2025",
+    title: "Full Stack Web Developer Intern",
+    company: "Unified Mentor Pvt. Ltd. · Remote",
+    period: "June 2025 – Aug 2025",
     type: "work",
     summary:
-      "Industrial AI/ML training at IIT Ropar & NIELIT — focused on applied machine learning workflows, model experimentation, computer vision pipelines, and real-world deployment.",
-    tech: ["Deep Learning", "Applied ML", "Computer Vision", "Model Deployment", "PyTorch"],
-    logos: ["/iit_logo.png", "/nielit_logo.png"],
-  },
-  {
-    date: "JUL 2026 - JUN 2029",
-    title: "B.E — Data Science & Artificial Intelligence",
-    company: "Thapar Institute of Engineering & Technology",
-    period: "Jul 2026 – Jun 2029",
-    type: "education",
-    summary:
-      "Pursuing advanced coursework in deep learning, statistical modeling, and scalable AI engineering — with a focus on production-grade intelligent systems at one of India's premier engineering institutions.",
-    tech: ["Deep Learning", "Data Science", "AI Systems", "Software Engineering", "Research"],
-    logos: ["/tiet_logo.png"],
+      "Developed MatchHire, a full-stack job portal with distinct Applicant and Admin workflows using the MERN stack.",
+    bullets: [
+      "Developed 2 role-based dashboards for applicants and administrators, enabling distinct workflows for recruiters and job seekers.",
+      "Architected 15+ REST API endpoints and 4 MongoDB data models (User, Company, Job, Application) with Mongoose for full CRUD operations.",
+      "Engineered JWT authentication with bcrypt hashing, RBAC, middleware-protected routes, and Redux Toolkit state management persisted across 10+ pages.",
+    ],
+    tech: [
+      "React.js (Vite)",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "Redux Toolkit",
+      "React Router",
+      "JWT",
+      "Bcrypt",
+      "Tailwind CSS",
+      "ShadCN UI",
+      "Axios",
+      "Framer Motion",
+      "Multer",
+      "Cloudinary",
+      "Render",
+    ],
+    details: ["Project: MatchHire", "MERN stack", "15+ REST API endpoints", "4 MongoDB data models", "2 role-based dashboards"],
+    logos: [],
   },
 ];
 
@@ -108,7 +146,8 @@ const TiltCard = ({ item, revealed }: { item: TimelineItem; revealed: boolean })
       <p className="text-xs text-muted-foreground mb-1 font-medium tabular-nums">{item.period || item.date}</p>
       <h3 className="text-lg font-bold mb-1 text-foreground leading-snug">{item.title}</h3>
 
-      {item.company && <p className="text-sm text-muted-foreground mb-3">{item.company}</p>}
+      {item.company && <p className="text-sm text-muted-foreground mb-1">{item.company}</p>}
+      {item.location && <p className="text-xs text-muted-foreground/80 mb-3">{item.location}</p>}
 
       {item.logos && item.logos.length > 0 && (
         <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -126,6 +165,22 @@ const TiltCard = ({ item, revealed }: { item: TimelineItem; revealed: boolean })
       <p className="text-sm text-muted-foreground leading-relaxed mt-2" style={{ textAlign: "justify" }}>
         {item.summary}
       </p>
+
+      {item.bullets && (
+        <ul className="mt-3 space-y-2 text-sm text-muted-foreground leading-relaxed list-disc pl-4">
+          {item.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+        </ul>
+      )}
+
+      {item.details && (
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {item.details.map((detail) => (
+            <span key={detail} className="text-[11px] text-foreground/80 border border-border/70 bg-background/40 rounded-md px-2 py-1">
+              {detail}
+            </span>
+          ))}
+        </div>
+      )}
 
       <div className="mt-3 flex flex-wrap gap-1.5">
         {item.tech.map((tag) => (

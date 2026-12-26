@@ -11,26 +11,26 @@ const Contact = () => {
     {
       icon: <Mail className="w-5 h-5 text-gray-900 dark:text-gray-100" />,
       label: "Primary Email",
-      value: "kansalbhavya27@gmail.com",
-      href: "mailto:kansalbhavya27@gmail.com",
+      value: "dishadewangan0109@gmail.com",
+      href: "mailto:dishadewangan0109@gmail.com",
     },
     {
       icon: <Mail className="w-5 h-5 text-gray-900 dark:text-gray-100" />,
       label: "Secondary Email",
-      value: "kansalbhavya20@icloud.com",
-      href: "mailto:kansalbhavya20@icloud.com",
+      value: "+91-9131752343",
+      href: "tel:+919131752343",
     },
     {
       icon: <MapPin className="w-5 h-5 text-gray-900 dark:text-gray-100" />,
       label: "Location",
-      value: "Patiala, Punjab, India",
+      value: "Amaravati, AP, India",
       href: undefined,
     },
   ];
 
   const socials = [
-    { icon: <Github className="w-5 h-5" />, label: "GitHub", href: "https://github.com/BhavyaKansal20" },
-    { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", href: "https://linkedin.com/in/bhavyakansal20" },
+    { icon: <Github className="w-5 h-5" />, label: "GitHub", href: "https://github.com/DishaDewangan" },
+    { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", href: "https://linkedin.com/in/disha-dewangan" },
   ];
 
   return (
@@ -121,23 +121,23 @@ const Contact = () => {
                 <br />a project?
               </h3>
               <p className="text-muted-foreground text-base max-w-xs mx-auto">
-                Drop me an email and I will get back to you to discuss your requirements and collaboration goals.
+                Reach out for internships, full-stack roles, AI/ML collaborations, or just to talk about ideas.
               </p>
 
               <div className="flex flex-col gap-3 mt-8">
-                <a href="mailto:kansalbhavya27@gmail.com" target="_blank" rel="noopener noreferrer">
+                <a href="mailto:dishadewangan0109@gmail.com" target="_blank" rel="noopener noreferrer">
                   <Button size="lg" className="rounded-full gap-2 px-8 py-6 text-base font-medium w-full">
-                    Send Primary Email
+                    Send Email
                     <ArrowRight className="w-5 h-5" />
                   </Button>
                 </a>
-                <a href="mailto:kansalbhavya20@icloud.com" target="_blank" rel="noopener noreferrer">
+                <a href="tel:+919131752343" target="_blank" rel="noopener noreferrer">
                   <Button
                     size="lg"
                     variant="outline"
                     className="rounded-full gap-2 px-8 py-6 text-base font-medium w-full border-2"
                   >
-                    Send Secondary Email
+                    Call Me
                     <ArrowRight className="w-5 h-5" />
                   </Button>
                 </a>

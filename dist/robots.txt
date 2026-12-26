@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bhavyakansal.dev/sitemap.xml
+Sitemap: https://dishadewangan.dev/sitemap.xml

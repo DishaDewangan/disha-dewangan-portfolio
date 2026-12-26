@@ -32,4 +32,17 @@ export interface Project {
   repoNotes?: Record<string, any>;
 }
 
-export const projectsData = rawProjects as Project[];
+// Keep the featured portfolio aligned with Disha's README and resume.
+const featuredProjectIds = [
+  "matchhire",
+  "intervue",
+  "agenthive",
+  "greenfield",
+  "learnitt",
+  "calorix",
+  "visionwrite",
+];
+
+export const projectsData = featuredProjectIds
+  .map((id) => (rawProjects as Project[]).find((project) => project.id === id))
+  .filter((project): project is Project => Boolean(project));

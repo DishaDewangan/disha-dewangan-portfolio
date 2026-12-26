@@ -50,13 +50,15 @@ export default function Preloader({
     };
   }, [enterDurationMs, exitAfterMs, exitDurationMs, onDone, prefersReducedMotion]);
 
+  const message = "Hello";
+
   return (
     <div
       role="status"
       aria-live="polite"
       aria-label="Loading"
       className={cn(
-        "fixed inset-0 z-[10000] bg-white",
+        "fixed inset-0 z-[10000] bg-white dark:bg-slate-950",
         "flex items-center justify-center",
         "transform-gpu transition-transform ease-in-out",
         prefersReducedMotion ? "duration-0" : "duration-700",
@@ -64,16 +66,24 @@ export default function Preloader({
         className
       )}
     >
-      <img
-        src="/preloader.png"
-        alt=""
+      <div
         className={cn(
-          "h-auto w-[220px] select-none",
-          "animate-preloader-logo-in",
-          prefersReducedMotion && "animate-none"
+          "flex items-center justify-center gap-1 font-semibold text-4xl sm:text-5xl md:text-6xl tracking-tight",
+          "text-slate-950 dark:text-white",
+          prefersReducedMotion ? "opacity-100" : ""
         )}
-        draggable={false}
-      />
+      >
+        {message.split("").map((char, index) => (
+          <span
+            key={`preloader-letter-${index}`}
+            className="preloader-letter"
+            style={{ animationDelay: `${index * 0.12}s` }}
+          >
+            {char}
+          </span>
+        ))}
+        <span className="preloader-cursor" aria-hidden="true" />
+      </div>
     </div>
   );
 }

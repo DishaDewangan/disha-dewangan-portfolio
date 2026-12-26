@@ -27,13 +27,13 @@ const ScrollToTop = () => {
       {isVisible && (
         <button
           onClick={handleClick}
-          aria-label="Open AI chatbot"
-          className="fixed bottom-8 right-8 z-40 w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-transparent p-0 group hidden sm:flex items-center justify-center cursor-pointer aagni-float"
+          aria-label="Open portfolio assistant"
+          className="fixed bottom-8 right-8 z-40 w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-transparent p-0 group hidden sm:flex items-center justify-center cursor-pointer assistant-float"
         >
-          <div className="w-full h-full rounded-full overflow-hidden relative aagni-glow-blink">
+          <div className="w-full h-full rounded-full overflow-hidden relative assistant-glow-blink">
             <img 
-              src="/aagni-avatar.png" 
-              alt="AAGNI AI" 
+              src="/dishaphoto.jpeg" 
+              alt="Portfolio assistant avatar" 
               className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110 relative z-10"
             />
           </div>

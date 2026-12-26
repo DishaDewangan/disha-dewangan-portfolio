@@ -36,52 +36,47 @@ function buildDynamicProjectContext(): string {
 
 // Resume context for AI assistant
 const RESUME_CONTEXT = `PERSONAL INFORMATION & CONTACT:
-Name: Bhavya Kansal
-Role: AI/ML Engineer and Applied Research Builder
-Education: Diploma in CSE at Thapar Polytechnic College (2023-2026), Summer Training in Python/AI-ML/Cybersecurity (Jun-Aug 2025), AI/ML Intern Trainee at IIT & NIELIT Ropar (Jan-Jul 2026), B.Tech in Data Science & Artificial Intelligence at TIET — Thapar Institute of Engineering & Technology, Patiala (2026-2029)
-Primary Email: kansalbhavya27@gmail.com
-Secondary Email: kansalbhavya20@icloud.com
-LinkedIn: linkedin.com/in/bhavyakansal20
-GitHub: github.com/BhavyaKansal20
-Google Developer: g.dev/kansalbhavya20
-Portfolio: bhavyakansal.dev
-Location: Patiala, Punjab, India
+Name: Disha Dewangan
+Role: Final Year B.Tech CSE (AI/ML) Student @ SRM University AP | CGPA: 9.19/10
+Focus: Full-Stack Development (MERN) + Artificial Intelligence & Machine Learning
+Experience: Full Stack Developer Intern @ Unified Mentor Pvt. Ltd.
+Primary Email: dishadewangan0109@gmail.com
+Phone: +91-9131752343
+LinkedIn: linkedin.com/in/disha-dewangan
+GitHub: github.com/DishaDewangan
+LeetCode: leetcode.com/DishaDewangan
+Location: Amaravati, Andhra Pradesh, India
 PROFESSIONAL SUMMARY:
-AI/ML engineer focused on production-grade machine learning, multimodal AI systems, computer vision, and deep-tech automation. Bridging research and deployment to solve real-world engineering challenges. Currently pursuing B.Tech DS&AI at TIET — one of India's premier technical institutions.
+Full-stack developer and AI/ML engineer focused on building practical web applications and intelligent systems. Strong background in the MERN stack, GenAI integrations, and machine learning with experience shipping production-style projects.
 WORK EXPERIENCE:
-1. AI/ML Intern Trainee — IIT & NIELIT Ropar (Jan 2026 - Jul 2026)
-   - Industrial AI/ML training focused on applied machine learning workflows, model experimentation, computer vision pipelines, and real-world deployment
-   - Collaborated with research teams on deep learning projects
-2. AI/ML & Cybersecurity Trainee — Thapar Polytechnic College (Jun 2025 - Aug 2025)
-   - Intensive summer training in Python, AI/ML, and cybersecurity through practical labs and mini-project implementation
+1. Full Stack Web Developer Intern — Unified Mentor Pvt. Ltd. (Jun 2025 - Aug 2025)
+   - Built MatchHire, a role-based job portal with applicant and admin dashboards.
+   - Built 15+ REST APIs and 4 MongoDB models using the MERN stack.
+   - Implemented JWT auth, RBAC, Redux Toolkit state handling, and file uploads with Cloudinary.
 TECHNICAL SKILLS:
-Programming Languages: Python, C++, JavaScript, TypeScript
-Frameworks & Technologies:
-- AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, Keras, NumPy, Pandas, Matplotlib, SciPy, CUDA, mlflow, LangChain
-- Web/Backend: FastAPI, Flask, React, Next.js, NodeJS, NestJS, TailwindCSS, Three.js, Vite, Streamlit, Flutter, HTML5, Jinja
-- Databases/Cloud: PostgreSQL, MongoDB, MySQL, SQLite, Firebase, Google Cloud, Render, Vercel, Supabase
-- Tools: HuggingFace Transformers, YOLO, MediaPipe, Gradio, OCR, IoT, Robotics, Raspberry Pi, Edge AI, Git
+Programming Languages: C, C++, Java, JavaScript (ES6+), TypeScript, Python
+Frontend: React.js, Next.js, Redux Toolkit, React Router, HTML5, CSS3, Tailwind CSS, ShadCN UI, Framer Motion, Axios, Vite
+Backend: Node.js, Express.js, Flask, FastAPI, REST APIs, JWT, Bcrypt, RBAC, Multer
+Databases: MongoDB (Mongoose), MySQL, PostgreSQL, SQLite, Redis, Qdrant, ChromaDB
+Machine Learning & Deep Learning: XGBoost, Scikit-learn, TensorFlow, Keras, PyTorch, Pandas, NumPy, Matplotlib, Seaborn, CNN, RNN/LSTM, OpenCV, NLTK, Grad-CAM
+Generative AI & AI Agents: LLMs, LangChain, LangGraph, RAG, Groq, OpenRouter, Gemini API, OpenAI, Hugging Face, MCP, Web Speech API
+Integrations & Deployment: Firebase, Google OAuth, Razorpay, Cloudinary, GitHub Actions, AWS, Docker, CI/CD, Render, Vercel
 PROJECT PORTFOLIO:
-1. Healthy AI — Medical AI platform (Live on Render)
-2. ChromaCrystal UHD — AI image enhancement (Live on Hugging Face Spaces)
-3. SignLang AI — Sign language recognition system (Live on Hugging Face Spaces)
-4. DeepFake Scanner — Deepfake detection system (Live on Hugging Face Spaces)
-5. ML House Price Prediction — Regression ML model (Live on Hugging Face Spaces)
-6. RetiNex AI — Diabetic Retinopathy Detection with GradCAM explainability
-7. Machine Learning — ML algorithms & experiments repository
-8. Deep Learning — DL architectures & research implementations
-9. AAGNI Assistant — Intelligent Telegram-powered AI assistant
-10. Immutable Doc-Verify — Blockchain document verification
-11. NeuroLock AI — AI-powered security system
-12. Datasets — Curated ML training datasets
+1. MatchHire — Full-stack job portal with role-based dashboards and JWT/RBAC auth
+2. Intervue — AI interview platform with resume parsing, LLM-based questions, voice Q&A, and Razorpay credits
+3. AgentHive — LangGraph multi-agent microservices platform with Qdrant RAG and Redis memory
+4. GreenField — AI agriculture assistant for crop, soil, disease, fertilizer, and weather guidance
+5. LearnItt — AI-powered LMS with Student/Instructor dashboards and Gemini API smart search
+6. CaloriX — Calories burnt prediction system achieving 99.94% R² accuracy with XGBoost
+7. VisionWrite — Deep learning image captioning system using InceptionV3 + LSTM
 ACHIEVEMENTS:
-- Built 12+ production projects including 10+ AI-first systems
-- Google Developer Program Member with 10+ badges
-- Active in generative AI, multimodal reasoning, medical CV, and ethical AI development
-- Trained at IIT Ropar & NIELIT — top-tier industrial AI exposure
+- Built 7 featured projects spanning full-stack web apps, GenAI, and AI systems
+- Oracle Certified Professional: Java SE 17 Developer
+- Completed The Complete 2024 Web Development Bootcamp and Getting Started With GenAI Workshop
+- Open to SDE roles, AI/ML internships, and impactful collaboration opportunities
 AVAILABILITY:
-Open to AI/ML internships, deep-tech research collaborations, and selective freelance projects.
-Contact: kansalbhavya27@gmail.com or kansalbhavya20@icloud.com
+Open to SDE roles, AI/ML internships, and collaborative product-building opportunities.
+Contact: dishadewangan0109@gmail.com or +91-9131752343
 `;
 
 interface GeminiResponse {
@@ -117,7 +112,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "foundation",
     tags: ["about", "summary", "identity", "profile"],
     content:
-      "Bhavya Kansal is an AI/ML engineer focused on production-grade machine learning, multimodal AI systems, and practical deep-tech automation for real-world problems.",
+      "Disha Dewangan is a full-stack developer and AI/ML engineer focused on building practical web applications and intelligent systems with strong engineering fundamentals.",
   },
   {
     id: "current-phase",
@@ -125,7 +120,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "current",
     tags: ["current", "focus", "now", "research", "work"],
     content:
-      "Current focus includes applied AI deployment, multimodal reasoning systems, ethical AI, and practical product-grade engineering while pursuing B.Tech in DSAI at TIET (2026-2029).",
+      "Current focus includes full-stack product development, GenAI integrations, and machine learning systems while completing the final year of B.Tech in CSE (AI/ML) at SRM University AP.",
   },
   {
     id: "past-education-timeline",
@@ -133,7 +128,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "past",
     tags: ["past", "timeline", "education", "internship", "experience"],
     content:
-      "Completed Diploma in CSE at Thapar Polytechnic College (2023-2026). Completed summer training in Python, AI/ML, and cybersecurity (Jun-Aug 2025). Completed AI/ML intern training at IIT Ropar and NIELIT Ropar (Jan-Jul 2026).",
+      "Completed school education with 91% in CBSE XII and 96% in CBSE X, and is currently pursuing B.Tech CSE (AI/ML) at SRM University AP with a CGPA of 9.19/10. Worked as a Full Stack Web Developer Intern at Unified Mentor Pvt. Ltd. in Jun-Aug 2025.",
   },
   {
     id: "future-direction",
@@ -141,7 +136,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "future",
     tags: ["future", "roadmap", "goals", "plans", "next"],
     content:
-      "Future direction is to scale multimodal AI products, strengthen research-to-production execution, and collaborate on deep-tech systems in AI infrastructure, automation, and practical deployment pipelines.",
+      "Future direction is to continue building full-stack AI products, deepen knowledge of system design and GenAI, and collaborate on impactful engineering opportunities in software and machine learning.",
   },
   {
     id: "stack-ai-ml",
@@ -149,7 +144,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "foundation",
     tags: ["skills", "tech", "stack", "ai", "ml", "frameworks"],
     content:
-      "Core AI/ML stack includes Python, PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Plotly, SciPy, MLflow, CUDA, HuggingFace Transformers, YOLO, OCR, MediaPipe, and edge AI workflows.",
+      "Core AI/ML stack includes Python, XGBoost, scikit-learn, TensorFlow, Keras, CNN, RNN/LSTM, Pandas, NumPy, Matplotlib, Seaborn, OpenRouter, and Gemini API.",
   },
   {
     id: "stack-web-cloud",
@@ -157,14 +152,14 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "foundation",
     tags: ["backend", "frontend", "cloud", "deployment", "engineering"],
     content:
-      "Engineering stack includes FastAPI, Flask, React, Next.js, Node.js, NestJS, TailwindCSS, Three.js, Vite, Streamlit, PostgreSQL, MongoDB, MySQL, SQLite, Supabase, Firebase, Google Cloud, Render, and Vercel.",
+      "Engineering stack includes React.js, Node.js, Express.js, MongoDB, Mongoose, Redux Toolkit, Tailwind CSS, ShadCN UI, Firebase Auth, Google OAuth, Cloudinary, Razorpay, Render, and Vercel.",
   },
   {
     id: "projects-signature",
     title: "Signature Projects",
     period: "foundation",
     tags: ["projects", "portfolio", "build", "systems", "best", "top"],
-    content: `Bhavya's projects ranked by quality and impact:\n${buildDynamicProjectContext()}`,
+    content: `Disha's projects ranked by quality and impact:\n${buildDynamicProjectContext()}`,
   },
   {
     id: "leadership-impact",
@@ -172,7 +167,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "current",
     tags: ["leadership", "impact", "engineering", "achievements"],
     content:
-      "Built 12+ projects including 7+ AI-first systems. Open to AI/ML internships, research collaborations, and deep-tech engineering projects.",
+      "Built multiple full-stack and AI projects with measurable outcomes, including a job portal, AI interview platform, LMS, and machine learning regression systems. Open to SDE roles and AI/ML opportunities.",
   },
   {
     id: "assistant-capabilities",
@@ -180,7 +175,7 @@ const PERSONAL_KNOWLEDGE_BASE: KnowledgeChunk[] = [
     period: "foundation",
     tags: ["assistant", "chatbot", "links", "actions", "automation"],
     content:
-      "AAGNI AI can answer detailed questions, share clickable links, open Bhavya's profiles, compose email actions, navigate portfolio sections, and help with collaboration or resume requests.",
+      "This assistant can answer detailed questions, share clickable links, open Disha's profiles, compose email actions, navigate portfolio sections, and help with collaboration or resume requests.",
   },
 ];
 
@@ -245,7 +240,7 @@ async function fetchLiveGithubSnapshot(): Promise<string> {
   }
 
   try {
-    const response = await fetch("https://api.github.com/users/BhavyaKansal20/repos?per_page=20&sort=updated");
+    const response = await fetch("https://api.github.com/users/DishaDewangan/repos?per_page=20&sort=updated");
     if (!response.ok) return "";
 
     const raw = await response.json();
@@ -336,38 +331,38 @@ function buildRagContext(query: string): string {
 // Fallback responses for common queries when AI fails
 const fallbackResponses: Record<string, string> = {
   "work style": "I work in a research-driven but execution-focused way, validating models with metrics and shipping robust systems with practical deployment constraints in mind.",
-  "experience": "I completed summer training in Python, AI/ML, and cybersecurity at Thapar Polytechnic College, followed by AI/ML internship training at IIT Ropar and NIELIT Ropar focused on applied machine learning, experimentation, and deployment-ready implementations.",
-  "skills": "I primarily work with Python, PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, FastAPI, Flask, React, Next.js, and cloud platforms like Supabase, Firebase, and Vercel, along with applied automation and multimodal AI pipelines.",
-  "education": "I completed my Diploma in Computer Science Engineering at Thapar Polytechnic College (2023-2026), completed summer training in Python, AI/ML, and cybersecurity, completed AI/ML intern training at IIT & NIELIT Ropar, and am pursuing B.Tech in DSAI at Thapar Institute (2026-2029).",
-  "projects": "My key projects include Healthy AI, ChromaCrystal UHD, SignLang AI, DeepFake Scanner, ML House Price Prediction, RetiNex AI, Machine Learning, Deep Learning, Datasets, AAGNI Assistant, Immutable Doc-Verify, and NeuroLock AI.",
-  "contact": "You can reach me at kansalbhavya27@gmail.com or kansalbhavya20@icloud.com, connect on LinkedIn (linkedin.com/in/bhavyakansal20), or visit github.com/BhavyaKansal20.",
+  "experience": "I completed a Full Stack Web Developer internship at Unified Mentor Pvt. Ltd. and built a role-based job portal, while also working on AI-powered interview and LMS applications.",
+  "skills": "Disha's resume skill set includes C, C++, Java, JavaScript ES6+, TypeScript, Python, React.js, Next.js, Redux Toolkit, React Router, HTML5, CSS3, Tailwind CSS, ShadCN UI, Framer Motion, Axios, Vite, Node.js, Express.js, Flask, FastAPI, REST APIs, JWT, RBAC, Bcrypt, Multer, MongoDB with Mongoose, MySQL, PostgreSQL, SQLite, Redis, Qdrant, ChromaDB, XGBoost, Scikit-learn, TensorFlow, Keras, PyTorch, Pandas, NumPy, Matplotlib, Seaborn, CNN, RNN/LSTM, OpenCV, NLTK, Grad-CAM, LLMs, LangChain, LangGraph, RAG, Groq, OpenRouter, Gemini API, OpenAI, Hugging Face, MCP, Firebase, Google OAuth, Razorpay, Cloudinary, GitHub Actions, AWS, Docker, CI/CD, Render, Vercel, Git, GitHub, VS Code, and Postman.",
+  "education": "I am pursuing B.Tech in Computer Science and Engineering (AI/ML) at SRM University AP with a CGPA of 9.19/10, and I completed my schooling at Krishna Public School with 91% in XII and 96% in X.",
+  "projects": "My key projects include Healthy AI, ChromaCrystal UHD, SignLang AI, DeepFake Scanner, ML House Price Prediction, RetiNex AI, Immutable Doc-Verify, NeuroLock AI, and other full-stack and AI systems built with React, Node.js, Express, MongoDB, and GenAI APIs.",
+  "contact": "You can reach me at dishadewangan0109@gmail.com or call +91-9131752343, connect on LinkedIn (linkedin.com/in/disha-dewangan), or visit github.com/DishaDewangan.",
   "achievements": "I have built 12+ projects including 7+ AI-first systems with practical deployment experience across healthcare AI, accessibility, computer vision, and automation.",
   "leadership": "I focus on leading projects end-to-end, from model prototyping to production-ready implementation and deployment.",
   "availability": "I am open to AI/ML internships, research collaborations, deep-tech projects, and startup partnerships.",
-  "text": "You can reach Bhavya through bhavyakansal.dev, LinkedIn (linkedin.com/in/bhavyakansal20), or email (kansalbhavya27@gmail.com).",
-  "contact information": "Feel free to reach out via kansalbhavya27@gmail.com or connect on LinkedIn at linkedin.com/in/bhavyakansal20.",
+  "text": "You can reach Disha through LinkedIn (linkedin.com/in/disha-dewangan), email (dishadewangan0109@gmail.com), or phone (+91-9131752343).",
+  "contact information": "Feel free to reach out via dishadewangan0109@gmail.com or connect on LinkedIn at linkedin.com/in/disha-dewangan.",
 };
 
 const fallbackPatterns: Array<{ test: RegExp; value: string }> = [
   {
     test: /\b(skill|skills|tech stack|technolog|framework|tools)\b/i,
     value:
-      "I work primarily with Python, PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, FastAPI, Flask, React, Next.js, and cloud platforms like Supabase, Firebase, and Vercel.",
+      "Disha works with C, C++, Java, JavaScript ES6+, TypeScript, Python, React.js, Next.js, Redux Toolkit, Node.js, Express.js, Flask, FastAPI, MongoDB, MySQL, PostgreSQL, SQLite, Redis, Qdrant, ChromaDB, XGBoost, Scikit-learn, TensorFlow, Keras, PyTorch, LangChain, LangGraph, RAG, Groq, Gemini API, OpenAI, Hugging Face, MCP, AWS, Docker, GitHub Actions, Render, Vercel, Git, and Postman.",
   },
   {
     test: /\b(project|projects|built|build)\b/i,
     value:
-      "My key projects include Healthy AI, ChromaCrystal UHD, SignLang AI, DeepFake Scanner, ML House Price Prediction, RetiNex AI, Machine Learning, Deep Learning, Datasets, AAGNI Assistant, Immutable Doc-Verify, and NeuroLock AI.",
+      "My key projects include Healthy AI, ChromaCrystal UHD, SignLang AI, DeepFake Scanner, ML House Price Prediction, RetiNex AI, Immutable Doc-Verify, NeuroLock AI, and other full-stack AI systems built with React, Node.js, Express, MongoDB, and GenAI APIs.",
   },
   {
     test: /\b(education|study|college|diploma|btech|degree)\b/i,
     value:
-      "I’m currently pursuing B.Tech in DSAI at Thapar Institute of Engineering & Technology, after completing Diploma in CSE at Thapar Polytechnic College.",
+      "I’m currently pursuing B.Tech in CSE (AI/ML) at SRM University AP with a CGPA of 9.19/10 while building full-stack and AI-powered projects.",
   },
   {
     test: /\b(contact|reach|email|linkedin|github)\b/i,
     value:
-      "You can reach Bhavya at [kansalbhavya27@gmail.com](mailto:kansalbhavya27@gmail.com), connect on [LinkedIn](https://linkedin.com/in/bhavyakansal20), or visit [GitHub](https://github.com/BhavyaKansal20).",
+      "You can reach Disha at [dishadewangan0109@gmail.com](mailto:dishadewangan0109@gmail.com), connect on [LinkedIn](https://linkedin.com/in/disha-dewangan), or visit [GitHub](https://github.com/DishaDewangan).",
   },
   {
     test: /\b(experience|intern|work|role|background)\b/i,
@@ -408,7 +403,7 @@ export async function queryAI(query: string): Promise<string> {
     const ragContext = buildRagContext(query);
     const liveGithubContext = await fetchLiveGithubSnapshot();
 
-    const prompt = `You are AAGNI AI, the intelligent virtual assistant for Bhavya Kansal's portfolio website. You work for Bhavya as his co-pilot and should provide helpful, accurate responses to visitors' questions. Consider the following detailed information about Bhavya:
+    const prompt = `You are the portfolio assistant for Disha Dewangan's portfolio website. You work for Disha as her intelligent helper and should provide helpful, accurate responses to visitors' questions. Consider the following detailed information about Disha:
 ${RESUME_CONTEXT}
 
 Retrieved RAG context for this question:
@@ -425,19 +420,19 @@ Question: ${query}
 You are a highly capable, intelligent assistant. Answer well:
 
 1. Intelligence & scope:
-   - You can reason about complex, technical, and open-ended questions. If a visitor asks a general or technical question (e.g. "explain transformers", "compare PyTorch vs TensorFlow", "review this idea"), answer it genuinely and accurately, then connect it back to Bhavya's relevant experience or projects when natural.
-   - When asked about Bhavya, prefer the retrieved RAG context and concrete metrics over generic claims.
+   - You can reason about complex, technical, and open-ended questions. If a visitor asks a general or technical question (e.g. "explain transformers", "compare PyTorch vs TensorFlow", "review this idea"), answer it genuinely and accurately, then connect it back to Disha's relevant experience or projects when natural.
+   - When asked about Disha, prefer the retrieved RAG context and concrete metrics over generic claims.
    - If asked about old/current/future work, answer in timeline order.
   - If the question is ambiguous, infer the most useful portfolio intent and answer with a short clarifying note plus the best direct action.
 
 2. Voice & tone:
-   - Refer to Bhavya in the third person ("Bhavya built...", "Bhavya specializes in...").
+   - Refer to Disha in the third person ("Disha built...", "Disha specializes in...").
    - Professional, warm, confident. Highlight real achievements and metrics.
 
 3. Formatting (rendered as rich text):
-   - Use **bold** for key terms, short bullet lists for multiple items, and clickable markdown links like [GitHub](https://github.com/BhavyaKansal20) whenever you mention a profile, project, resume, or email.
+   - Use **bold** for key terms, short bullet lists for multiple items, and clickable markdown links like [GitHub](https://github.com/DishaDewangan) whenever you mention a profile, project, resume, or email.
    - Be thorough but not padded: usually 2–6 sentences, or a tight bullet list. Never truncate mid-thought. It is fine to give a longer, well-structured answer for complex questions.
-  - When useful, include direct links to Bhavya's live site sections or profiles so the user can act immediately.
+  - When useful, include direct links to Disha's live site sections or profiles so the user can act immediately.
   - When the user asks for contact details, documents, profiles, or navigation, prefer direct links and, if helpful, a single action block at the end.
   - If the visitor asks for something that can be done on the site, keep the answer concise and pair it with the most useful action rather than over-explaining.
 
@@ -459,14 +454,14 @@ Answer the question now.`;
             "Content-Type": "application/json",
             Authorization: `Bearer ${openRouterApiKey}`,
             "HTTP-Referer": String(env.VITE_SITE_URL || window.location.origin || "http://localhost:8080"),
-            "X-Title": "Bhavya Kansal Portfolio",
+            "X-Title": "Disha Dewangan Portfolio",
           },
           body: JSON.stringify({
             model: openRouterModel,
             messages: [
               {
                 role: "system",
-                content: "You are AAGNI AI, Bhavya Kansal's intelligent virtual assistant. Answer questions about Bhavya's projects, experience, and skills in the third person, concisely, accurately, and professionally.",
+                content: "You are the portfolio assistant for Disha Dewangan. Answer questions about Disha's projects, experience, and skills in the third person, concisely, accurately, and professionally.",
               },
               {
                 role: "user",

@@ -62,13 +62,13 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           {/* Left Column */}
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-white">bhavyakansal.dev</h3>
+            <h3 className="text-2xl font-bold text-white">dishadewangan.dev</h3>
             <p className="text-gray-400" style={{ textAlign: "justify" }}>
-              AI/ML engineer building production-ready systems across healthcare AI, accessibility, computer vision, and practical automation.
+              Full-stack developer and AI/ML engineer building MERN apps, GenAI products, and machine learning systems with real-world impact.
             </p>
             <div className="flex gap-3">
               <a
-                href="https://linkedin.com/in/bhavyakansal20"
+                href="https://linkedin.com/in/disha-dewangan"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all"
@@ -76,7 +76,7 @@ const Footer = () => {
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="https://github.com/BhavyaKansal20"
+                href="https://github.com/DishaDewangan"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all"
@@ -84,7 +84,7 @@ const Footer = () => {
                 <Github className="w-5 h-5" />
               </a>
               <a
-                href="mailto:kansalbhavya27@gmail.com"
+                href="mailto:dishadewangan0109@gmail.com"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all"
               >
                 <Mail className="w-5 h-5" />
@@ -116,17 +116,17 @@ const Footer = () => {
               </p>
               <div className="space-y-2">
                 <a
-                  href="mailto:kansalbhavya27@gmail.com"
+                  href="mailto:dishadewangan0109@gmail.com"
                   className="text-sm text-white hover:text-blue-400 flex items-center gap-2 transition-colors"
                 >
-                  kansalbhavya27@gmail.com
+                  dishadewangan0109@gmail.com
                   <ArrowUp className="w-4 h-4 rotate-45" />
                 </a>
                 <a
-                  href="mailto:kansalbhavya20@icloud.com"
+                  href="tel:+919131752343"
                   className="text-sm text-gray-400 hover:text-blue-400 flex items-center gap-2 transition-colors"
                 >
-                  kansalbhavya20@icloud.com
+                  +91-9131752343
                   <ArrowUp className="w-4 h-4 rotate-45" />
                 </a>
               </div>
@@ -145,7 +145,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-gray-400">
-              © 2026 Bhavya Kansal. All rights reserved.
+              © 2026 Disha Dewangan. All rights reserved.
             </p>
             <div className="flex gap-6 text-xs text-gray-400">
               <span className="flex items-center gap-2">
@@ -162,9 +162,8 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-sm text-gray-400">
-              Maintained by Bhavya Kansal.
+              Maintained by Disha Dewangan.
             </p>
-            <p className="text-xs text-white/70">जय श्री राम 🙏❤️</p>
           </div>
 
           {/* Command Palette Hint */}

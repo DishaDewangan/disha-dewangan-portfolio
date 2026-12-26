@@ -1,7 +1,7 @@
 <div align="center">
   <img src="image.png" alt="Portfolio Banner" width="100%"/>
-  <h1>👨‍💻 Bhavya Kansal — Personal Portfolio</h1>
-  <p><strong>AI Engineer | ML Researcher | Founder of MultiModex AI</strong></p>
+  <h1>👩‍💻 Disha Dewangan — Personal Portfolio</h1>
+  <p><strong>Full-Stack Developer | AI/ML Engineer | Problem Solver</strong></p>
 
   [![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)](https://react.dev/)
   [![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev/)
@@ -13,7 +13,7 @@
 
 ## 📌 Overview
 
-Welcome to the source code for my personal portfolio website! This repository contains a highly optimized, beautifully designed web application built with modern frontend technologies. It serves as my digital resume, showcasing my projects, research, and expertise in Artificial Intelligence and Machine Learning.
+Welcome to the source code for Disha Dewangan's personal portfolio. The site showcases her full-stack, Generative AI, and machine learning projects, along with education, experience, coding profiles, and contact information.
 
 ---
 
@@ -37,8 +37,8 @@ Want to run the portfolio locally? Follow these steps:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/BhavyaKansal20/BhavyaKansal.git
-cd BhavyaKansal
+git clone https://github.com/DishaDewangan/DishaDewangan.git
+cd DishaDewangan
 ```
 
 ### 2. Install Dependencies
@@ -74,6 +74,6 @@ This project is open-source and available under the **MIT License** — see the 
 ---
 
 <div align="center">
-  Designed & Built with ❤️ by <strong>Bhavya Kansal</strong><br>
-  <a href="https://bhavyakansal.dev">bhavyakansal.dev</a>
+  Designed & Built with ❤️ by <strong>Disha Dewangan</strong><br>
+  <a href="https://disha-dewangan-portfolio.vercel.app">disha-dewangan-portfolio.vercel.app</a>
 </div>

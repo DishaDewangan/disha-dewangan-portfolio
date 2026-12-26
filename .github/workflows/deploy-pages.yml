@@ -45,8 +45,8 @@ jobs:
       - name: Commit and Push Hourly Updates
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
-          git config --global user.name "BhavyaKansal20"
-          git config --global user.email "kansalbhavya27@gmail.com"
+          git config --global user.name "DishaDewangan"
+          git config --global user.email "dishadewangan0109@gmail.com"
           git add public/github-contributions.json public/google-profile.json public/leetcode-profile.json public/gfg-profile.json src/data/projects.json
           git commit --allow-empty -m "chore: automated hourly portfolio stats and projects update"
           git push origin main
@@ -55,7 +55,7 @@ jobs:
         env:
           VITE_OPENROUTER_API_KEY: ${{ secrets.VITE_OPENROUTER_API_KEY }}
           VITE_OPENROUTER_MODEL: ${{ secrets.VITE_OPENROUTER_MODEL }}
-          VITE_SITE_URL: https://bhavyakansal.dev
+          VITE_SITE_URL: https://disha-dewangan-portfolio.vercel.app
           VITE_GEMINI_API_KEY: ${{ secrets.VITE_GEMINI_API_KEY }}
           VITE_GEMINI_API_KEYS: ${{ secrets.VITE_GEMINI_API_KEYS }}
           VITE_LIVE_API_BASE_URL: ${{ secrets.VITE_LIVE_API_BASE_URL }}

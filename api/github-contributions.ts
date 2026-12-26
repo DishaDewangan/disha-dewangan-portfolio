@@ -103,7 +103,7 @@ export default async function handler(
   res: VercelResponse
 ) {
   try {
-    const username = req.query.user as string || "BhavyaKansal20";
+    const username = req.query.user as string || "DishaDewangan";
     
     const contributions = await fetchGitHubContributions(username);
 

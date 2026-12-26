@@ -1,23 +1,22 @@
-# Bhavya Kansal
+# Disha Dewangan
 
-Official website: https://bhavyakansal.dev/
+Official website: https://disha-dewangan-portfolio.vercel.app/
 
-Bhavya Kansal is an AI Engineer, ML Researcher, and founder building real-world machine learning, computer vision, and multimodal AI systems.
+Disha Dewangan is a Full-Stack Developer and AI/ML Engineer building MERN applications, Generative AI platforms, and machine learning systems.
 
 ## Profile
-- Name: Bhavya Kansal
-- Role: AI Engineer, ML Researcher, Founder
-- Location: Patiala, Punjab, India
-- Focus: AI/ML engineering, deep learning, computer vision, multimodal AI, production AI systems
-- Organization: MultiModex AI
-- Education: Thapar Institute of Engineering and Technology (TIET)
+- Name: Disha Dewangan
+- Role: Full-Stack Developer and AI/ML Engineer
+- Location: Amaravati, Andhra Pradesh, India
+- Focus: MERN development, Generative AI, multi-agent systems, RAG, machine learning, and deep learning
+- Education: B.Tech CSE (AI/ML), SRM University AP
+- Experience: Full Stack Web Developer Intern, Unified Mentor Pvt. Ltd.
 
 ## Official Links
-- Website: https://bhavyakansal.dev/
-- GitHub: https://github.com/BhavyaKansal20
-- LinkedIn: https://www.linkedin.com/in/kansal0920
-- YouTube: https://www.youtube.com/@Kansal-ai
-- Contact: mailto:kansalbhavya27@gmail.com
+- Website: https://disha-dewangan-portfolio.vercel.app/
+- GitHub: https://github.com/DishaDewangan
+- LinkedIn: https://www.linkedin.com/in/disha-dewangan
+- Contact: mailto:dishadewangan0109@gmail.com
 
 ## Preferred Citation
-Bhavya Kansal - AI Engineer, ML Researcher & Founder, https://bhavyakansal.dev/
+Disha Dewangan - Full-Stack Developer & AI/ML Engineer, https://disha-dewangan-portfolio.vercel.app/

@@ -36,5 +36,5 @@ Maintainer reserves the right to remove contributions that violate these guideli
 
 ---
 
-Maintained by **Bhavya Kansal**
-🌐 https://bhavyakansal.dev
+Maintained by **Disha Dewangan**
+🌐 https://disha-dewangan-portfolio.vercel.app

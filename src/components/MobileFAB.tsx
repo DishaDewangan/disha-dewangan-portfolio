@@ -8,7 +8,7 @@ const MobileFAB: React.FC = () => {
 
   useEffect(() => {
     // Check if welcome popup has been shown before
-    const popupShown = localStorage.getItem('aagni-welcome-shown');
+    const popupShown = localStorage.getItem('portfolio-assistant-welcome-shown');
     if (!popupShown) {
       const timer = setTimeout(() => {
         setShowTooltip(true);
@@ -16,7 +16,7 @@ const MobileFAB: React.FC = () => {
         // Auto dismiss after 8 seconds
         setTimeout(() => {
           setShowTooltip(false);
-          localStorage.setItem('aagni-welcome-shown', 'true');
+          localStorage.setItem('portfolio-assistant-welcome-shown', 'true');
         }, 8000);
       }, 2000);
 
@@ -85,15 +85,15 @@ const MobileFAB: React.FC = () => {
     <>
       <button
         ref={fabRef}
-        aria-label="Open AI chatbot"
+        aria-label="Open portfolio assistant"
         onClick={handleClick}
         id="mobile-fab"
-        className="fixed bottom-6 right-4 md:bottom-8 md:right-8 z-40 w-16 h-16 md:w-20 md:h-20 rounded-full bg-transparent p-0 group flex items-center justify-center cursor-pointer aagni-float"
+        className="fixed bottom-6 right-4 md:bottom-8 md:right-8 z-40 w-16 h-16 md:w-20 md:h-20 rounded-full bg-transparent p-0 group flex items-center justify-center cursor-pointer assistant-float"
       >
-        <div className="w-full h-full rounded-full overflow-hidden relative aagni-glow-blink">
+        <div className="w-full h-full rounded-full overflow-hidden relative assistant-glow-blink">
           <img 
-            src="/aagni-avatar.png" 
-            alt="AAGNI AI" 
+            src="/dishaphoto.jpeg" 
+            alt="Portfolio assistant avatar" 
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110 relative z-10"
           />
         </div>
@@ -102,46 +102,46 @@ const MobileFAB: React.FC = () => {
       {/* Welcome speech bubble */}
       {showTooltip && (
         <div 
-          className="fixed bottom-24 right-4 md:bottom-32 md:right-8 z-50 max-w-[220px] aagni-popup-appear"
+          className="fixed bottom-24 right-4 md:bottom-32 md:right-8 z-50 max-w-[220px] assistant-popup-appear"
         >
           <div className="bg-[#111b21] border border-[#2a3942] text-[#e9edef] px-4 py-3 rounded-2xl rounded-br-sm text-sm shadow-2xl">
-            <span className="text-base mr-1">👋</span> Hey! I'm <strong className="text-cyan-400">AAGNI AI</strong> — ask me anything about Bhavya!
+            <span className="text-base mr-1">👋</span> Hey! I'm <strong className="text-cyan-400">the portfolio assistant</strong> — ask me anything about Disha!
           </div>
         </div>
       )}
 
       <style>{`
-        @keyframes aagniFloat {
+        @keyframes assistantFloat {
           0%, 100% { transform: translateY(0px); }
           50% { transform: translateY(-6px); }
         }
 
-        @keyframes aagniGlowBlink {
+        @keyframes assistantGlowBlink {
           0%, 100% { box-shadow: 0 0 0px rgba(6, 182, 212, 0), 0 0 0px rgba(59, 130, 246, 0); }
           50% { box-shadow: 0 0 14px rgba(6, 182, 212, 0.6), 0 0 28px rgba(59, 130, 246, 0.3); }
         }
 
-        @keyframes aagniPopupAppear {
+        @keyframes assistantPopupAppear {
           0% { opacity: 0; transform: translateY(12px) scale(0.9); }
           100% { opacity: 1; transform: translateY(0) scale(1); }
         }
 
-        @keyframes aagniPopupFade {
+        @keyframes assistantPopupFade {
           0% { opacity: 1; }
           100% { opacity: 0; transform: translateY(-8px) scale(0.95); }
         }
 
-        .aagni-float {
-          animation: aagniFloat 3s ease-in-out infinite;
+        .assistant-float {
+          animation: assistantFloat 3s ease-in-out infinite;
         }
 
-        .aagni-glow-blink {
-          animation: aagniGlowBlink 2.5s ease-in-out infinite;
+        .assistant-glow-blink {
+          animation: assistantGlowBlink 2.5s ease-in-out infinite;
           border-radius: 9999px;
         }
 
-        .aagni-popup-appear {
-          animation: aagniPopupAppear 0.4s ease-out, aagniPopupFade 0.5s ease-in 7.5s forwards;
+        .assistant-popup-appear {
+          animation: assistantPopupAppear 0.4s ease-out, assistantPopupFade 0.5s ease-in 7.5s forwards;
           animation-fill-mode: both;
         }
       `}</style>
